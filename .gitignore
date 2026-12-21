@@ -4,10 +4,12 @@
 .Ruserdata
 renv.lock
 .gitignore
-.gitattributes
 
 README_old.md
 data/*
+!data/liberia_replication_data/
+data/liberia_replication_data/*
+!data/liberia_replication_data/STYL_Final.dta
 compare_methods/*
 output/liberia/*
 output/simulations/*
@@ -16,3 +18,6 @@ output/tables/*
 output/replicate_liberia_analysis/*
 output/*.Rda
 renv/*
+output/replicate_original_analysis/*
+
+*.Rout
