@@ -16,7 +16,8 @@ Third-party data
   Copyright 2017 American Economic Association. Licensed under the Creative Commons
   Attribution 4.0 International Public License.
 
-COPYRIGHT 2026
+COPYRIGHT 2026 Kaitlyn R. Webb, Soumya Mukherjee, Aratrika Mustafi,
+Aleksandra Slavković, Lars Vilhuber
 
 =================================================================
 Modified BSD License
