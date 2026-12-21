@@ -6,7 +6,7 @@
 
 ####### File locations ####################
 code_path = rprojroot::find_rstudio_root_file() #path to main dp-for-rct-paper-replication folder
-zipped_BJS_download="C:/Users/Kaitlyn/Downloads/113056-V2.zip" #path to download BJS (2025) zipped materials
+zipped_BJS_download=paste0(code_path,"/data/113056-V2.zip") #path to downloaded BJS (2025) zipped materials
 
 #location to save subset of BJS (2025) data which only includes rows and columns for Table 2b of BJS (2017).
 BJS_data_path=paste0(code_path,"/data/LiberiaRound5.Rda")
@@ -35,4 +35,7 @@ simulation.plot.parameters=list("pt.sz1"=0.3,"ln.sz1"=0.7,"bs.sz1"=8,
 #####################################################
 ######## Liberia Study Replication Variables #########
 #####################################################
+
+#suffix shared by liberia_compare_methods_covariate_sets.R (writes) and liberia_tables.R (reads)
+liberia.file.suffix="v02132026"
 

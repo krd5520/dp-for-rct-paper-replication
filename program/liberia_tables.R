@@ -5,9 +5,8 @@ basepath = rprojroot::find_rstudio_root_file()
 main.start=proc.time()
 
 
-#file.suffix="v0321_all_eps2_binssixth_nostandardize"
-file.suffix="v0321_all_eps2_binssixth_allstandardize"
-file.suffix="v02132026"
+source(paste0(basepath,"/user_defined_variables.R"))
+file.suffix=liberia.file.suffix
 outputpath=paste0(basepath,"/output")
 in.datapath=paste0(outputpath,"/liberia/liberia_ITT_compare_methods_data_",file.suffix,".Rda")
 out.datapath=paste0(basepath,"/data")
@@ -39,8 +38,8 @@ load(in.datapath)
 
 #change the names of DP model-based method
 change.DPMb.names.tables=list("DP-Mb Same Privacy"="\\dpmb{1}",
-                              "DP-Mb_Eps10_Del0"="\\dpmb{1}",
-                              "DP-Mb_Eps18_Del0"="\\dpmb{9}")
+                              "DP-Mb_Eps2_Del0"="\\dpmb{2}",
+                              "DP-Mb_Eps9_Del0"="\\dpmb{9}")
 change.method.names.plots=list("Confidential"="Confidential",
                                "MV Histogram"="MV Histogram",
                                "Hybrid"="Hybrid",
