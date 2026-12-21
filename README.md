@@ -159,7 +159,9 @@ dp-for-rct-paper-replication/
 │   ├── liberia_replicate_original_table2b.R         # replicates BJS (2017) Table 2b
 │   ├── liberia_variable_tables.R                    # tables of BJS variables
 │   ├── liberia_compare_methods_covariate_sets.R     # compares the mechanisms on the BJS data
-│   └── liberia_tables.R                             # tables and figures from that comparison
+│   ├── liberia_tables.R                             # tables and figures from that comparison
+│   ├── mvhist_feasibility.R                         # check, not used in the paper: stability-based histogram on the BJS data
+│   └── check_genmodel_se_normal.R                   # check, not used in the paper: effect of se.normal on GenModel
 ├── data/
 │   └── liberia_replication_data/STYL_Final.dta      # BJS data
 ├── code/                         # final versions of the utility figures; see code/README.md
