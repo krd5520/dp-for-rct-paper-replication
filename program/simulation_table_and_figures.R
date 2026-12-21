@@ -126,10 +126,10 @@ treat.itt$MethMod=paste0(treat.itt$Method,"_",treat.itt$Model)
 treat.itt.notdpmb=treat.itt%>%filter(grepl("Confidential|Hybrid|Histogram",Method))
 treat.itt.onlydpmb=treat.itt%>%filter(!grepl("Confidential|Hybrid|Histogram",Method))
 
-temp.notdpmb=dplyr::bind_rows(tapply(treat.itt.notdpmb$StdErr,treat.itt.notdpmb$MethMod,summary))
+temp.notdpmb=dplyr::bind_rows(c(tapply(treat.itt.notdpmb$StdErr,treat.itt.notdpmb$MethMod,summary)))
 min(temp.notdpmb$Min.)
 max(temp.notdpmb$Max.)
-temp.onlydpmb=dplyr::bind_rows(tapply(treat.itt.onlydpmb$StdErr,treat.itt.onlydpmb$MethMod,summary))
+temp.onlydpmb=dplyr::bind_rows(c(tapply(treat.itt.onlydpmb$StdErr,treat.itt.onlydpmb$MethMod,summary)))
 min(temp.onlydpmb$Min.)
 max(temp.onlydpmb$Max.)
 tapply(treat.itt.onlydpmb$StdErr,treat.itt.onlydpmb$MethMod,summary)
@@ -151,7 +151,7 @@ plotdata.itt.save<-ITT1%>%
   filter(Treatment!="control")%>%
   #filter(grepl("Pure",Model))%>%
   mutate(true_treff=5,
-         "rep"=as.numeric(substring(Sim, first=4,last=NULL)))
+         "rep"=as.numeric(substring(Sim, first=4)))
 
 plotdata.itt.save$Method=factor(plotdata.itt.save$Method,
                            levels=c("Confidential","MV Histogram","Hybrid","DP Model-based"),
@@ -479,18 +479,18 @@ treat.itt.conf=treat.itt%>%filter(grepl("Confidential",Method))
 treat.itt.notdpmb=treat.itt%>%filter(grepl("Hybrid|Histogram",Method))
 treat.itt.onlydpmb=treat.itt%>%filter(!grepl("Confidential|Hybrid|Histogram",Method))
 
-temp.conf=dplyr::bind_rows(tapply(treat.itt.conf$StdErr,treat.itt.conf$MethMod,summary))
+temp.conf=dplyr::bind_rows(c(tapply(treat.itt.conf$StdErr,treat.itt.conf$MethMod,summary)))
 min(temp.conf$Min.)
 max(temp.conf$Max.)
-temp.notdpmb=dplyr::bind_rows(tapply(treat.itt.notdpmb$StdErr,treat.itt.notdpmb$MethMod,summary))
+temp.notdpmb=dplyr::bind_rows(c(tapply(treat.itt.notdpmb$StdErr,treat.itt.notdpmb$MethMod,summary)))
 min(temp.notdpmb$Min.)
 max(temp.notdpmb$Max.)
-temp.onlydpmb=dplyr::bind_rows(tapply(treat.itt.onlydpmb$StdErr,treat.itt.onlydpmb$MethMod,summary))
+temp.onlydpmb=dplyr::bind_rows(c(tapply(treat.itt.onlydpmb$StdErr,treat.itt.onlydpmb$MethMod,summary)))
 min(temp.onlydpmb$Min.)
 max(temp.onlydpmb$Max.)
 for(method in unique(treat.itt$Method)){
   temp=treat.itt%>%filter(Method==method)
-  temp.se=dplyr::bind_rows(tapply(temp$StdErr,temp$MethMod,summary))
+  temp.se=dplyr::bind_rows(c(tapply(temp$StdErr,temp$MethMod,summary)))
   print(paste(method, "has min", round(min(temp.se$Min.),4),"and max",round(max(temp.se$Max.),4)))
 }
 
@@ -510,7 +510,7 @@ plotdata.itt.save<-ITT2.dedup%>%
   filter(Treatment!="control")%>%
   #filter(grepl("Pure",Model))%>%
   mutate(true_treff=5,
-         "rep"=as.numeric(substring(Sim, first=4,last=NULL)),
+         "rep"=as.numeric(substring(Sim, first=4)),
          "method"=Method)#%>%
   #rename(model=ModelLab, n_cont=NCont, n_bin=NCat, method=MethodLab,treff=ITT, ci_overlap=CI.overlap)
 plotdata.itt.save$method[grepl("Higher",plotdata.itt.save$Model)]="GenM-2"
