@@ -4,6 +4,7 @@ library(dplyr) #to use %>% command
 basepath = rprojroot::find_rstudio_root_file()
 main.start=proc.time()
 
+source(paste0(basepath,"/user_defined_variables.R"))
 outputpath=paste0(basepath,"/output")
 file.suffix=simulations.file.suffix
 #truetreat=-0.25
@@ -155,12 +156,15 @@ plotdata.itt.save<-ITT1%>%
 plotdata.itt.save$Method=factor(plotdata.itt.save$Method,
                            levels=c("Confidential","MV Histogram","Hybrid","DP Model-based"),
                            labels=c("Confidential","MV Histogram","Hybrid","GenModel"))
+#one row per estimate, with the confidential estimate of the same run in its own column
+# (the epsilon=5000 check is not plotted)
+conf.itt.save<-plotdata.itt.save%>%filter(Method=="Confidential")%>%
+  distinct(rep,conf_treff=ITT)
 plotdata.itt.savev2<-plotdata.itt.save%>%
-  rename(method=Method,epsilon=Epsilon,treff=ITT)%>%
-  tidyr::pivot_wider(names_from=method, values_from=treff)%>%
-  tidyr::pivot_longer(cols=c(`MV Histogram`,`Hybrid`,`GenModel`),names_to="method",values_to="treff")%>%
-  rename(conf_treff=Confidential)
-write.csv(plotdata.itt.savev2, file="output/sim1_privbudget.csv")
+  filter(Method!="Confidential",grepl("Pure",Model))%>%
+  left_join(conf.itt.save,by="rep")%>%
+  select(method=Method,epsilon=Epsilon,rep,treff=ITT,conf_treff,true_treff,ci_overlap=CI.overlap)
+write.csv(plotdata.itt.savev2, file=paste0(outputpath,"/sim1_privbudget.csv"),row.names=FALSE)
 
 head(plotdata.itt.savev2)
 dta.nrow=nrow(plotdata.itt)
@@ -520,10 +524,12 @@ plotdata.itt.save$model=gsub("HigherBudget_","",plotdata.itt.save$Model)
 plotdata.itt.save$model=factor(plotdata.itt.save$model,levels=c(paste("Model",seq(1,9)),"Unbounded","Finite Set"))
 
 plotdata.itt.savev2<-plotdata.itt.save%>%
-  rename(n_cont=NCont, n_bin=NCat, treff=ITT, ci_overlap=CI.overlap)%>%
-  tidyr::pivot_wider(names_from=method, values_from=treff)%>%
-  tidyr::pivot_longer(cols=c(`MV Histogram`,`Hybrid`,`GenM-1`,`GenM-2`),names_to="method",values_to="treff")%>%
-  rename(conf_treff=Confidential)
+  filter(method!="Confidential")%>%
+  left_join(plotdata.itt.save%>%filter(method=="Confidential")%>%distinct(model,rep,conf_treff=ITT),
+            by=c("model","rep"))%>%
+  mutate(n_cont=combos.NCov$NCont[match(as.character(model),combos.NCov$Model)],
+         n_bin=combos.NCov$NCat[match(as.character(model),combos.NCov$Model)])%>%
+  select(model,n_cont,n_bin,method,rep,treff=ITT,conf_treff,ci_overlap=CI.overlap)
 
 
 
@@ -539,7 +545,7 @@ ITT2.dedup$ModelLab=factor(ITT2.dedup$ModelLab,levels=c(paste("Model",seq(1,9)),
 
 table(plotdata.itt.savev2$model)
 summary(plotdata.itt.savev2)
-write.csv(plotdata.itt.savev2, file="output/sim2_models.csv")
+write.csv(plotdata.itt.savev2, file=paste0(outputpath,"/sim2_models.csv"),row.names=FALSE)
 
 
 

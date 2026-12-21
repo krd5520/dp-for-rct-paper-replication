@@ -6,7 +6,8 @@ main.start=proc.time()
 ####### Testing the multivariate histogram method on the Liberia Data
 #file path and file location parameters
 basepath = rprojroot::find_rstudio_root_file()
-file.suffix="v02132026_2"
+source(paste0(basepath,"/user_defined_variables.R"))
+file.suffix=liberia.file.suffix
 outputpath=paste0(basepath,"/output")
 in.datapath=paste0(basepath,"/data/liberia_replication_data/LiberiaRound5.Rds")
 out.datapath=paste0(basepath,"/data/liberia_replication_data")
