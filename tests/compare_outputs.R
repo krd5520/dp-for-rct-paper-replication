@@ -9,7 +9,8 @@
 #   an NA (often conf_treff) matches any value. Committed rows that were not regenerated are
 #   counted, but are not an error.
 # Other files: compared byte for byte.
-# In strict mode the script exits with an error if a file does not match.
+# In strict mode the script exits with an error if a file does not match. In both modes, it
+# exits with an error if a file was not produced.
 
 args=commandArgs(trailingOnly=TRUE)
 mode=args[1]; base.dir=args[2]; report.file=args[3]; files=args[-(1:3)]
@@ -39,10 +40,10 @@ match_rows=function(new,old){
 }
 
 lines=c(paste0("| File | Result |"),"|---|---|")
-ok.all=TRUE
+ok.all=TRUE; produced.all=TRUE
 for(f in files){
   base=file.path(base.dir,f)
-  if(!file.exists(f)){res="**not produced**"; ok=FALSE
+  if(!file.exists(f)){res="**not produced**"; ok=FALSE; produced.all=FALSE
   }else if(!file.exists(base)){res="new file, nothing to compare with"; ok=TRUE
   }else if(grepl("\\.csv$",f)){
     new=read_csv_plain(f); old=read_csv_plain(base)
@@ -79,4 +80,4 @@ header=paste0("Comparison with the committed results (",
               "): ",if(ok.all) "all match." else "**differences found**.")
 writeLines(c(header,"",lines),report.file)
 cat(header,"\n",paste(lines,collapse="\n"),"\n")
-if(mode=="strict" && !ok.all) quit(status=1)
+if(!produced.all || (mode=="strict" && !ok.all)) quit(status=1)

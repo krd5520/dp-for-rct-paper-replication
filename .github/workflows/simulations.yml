@@ -49,10 +49,11 @@ jobs:
         with:
           lfs: false # the simulations do not use the BJS data
 
-      - name: Keep the committed results for comparison
+      - name: Move the committed results aside, for comparison
+        # moved, not copied: a file the run does not write then shows as "not produced"
         run: |
           mkdir -p "$RUNNER_TEMP/baseline/output"
-          cp output/sim1_privbudget.csv output/sim2_models.csv "$RUNNER_TEMP/baseline/output/"
+          mv output/sim1_privbudget.csv output/sim2_models.csv "$RUNNER_TEMP/baseline/output/"
 
       - uses: ./.github/actions/build-image
 
