@@ -1,385 +1,361 @@
-"","covset","method","absdiff","ci_overlap","response","treatment"
-"1","Full Baseline","MV Histogram",0.184162780991843,0.517528515607642,"fam_asb_lt","cashassonly"
-"2","Full Baseline","MV Histogram",0.09179135763465,0.740345361694423,"fam_asb_lt","tpassonly"
-"3","Full Baseline","MV Histogram",0.177932883118134,0.478845149349864,"fam_asb_lt","tpcashass"
-"4","Full Baseline","MV Histogram",0.00303587347235387,0.967894099686483,"fam_asb_lt","Control"
-"5","Full Baseline","MV Histogram",0.0280987034059521,0.763886055541402,"drugssellever_ltav","cashassonly"
-"6","Full Baseline","MV Histogram",0.0146377434065003,0.869029606974529,"drugssellever_ltav","tpassonly"
-"7","Full Baseline","MV Histogram",0.0332082204977744,0.7034280911471,"drugssellever_ltav","tpcashass"
-"8","Full Baseline","MV Histogram",0.000267168478765928,0.982278025328385,"drugssellever_ltav","Control"
-"9","Full Baseline","MV Histogram",0.371610494493889,0.778121182516904,"stealnb_ltav","cashassonly"
-"10","Full Baseline","MV Histogram",0.583266812859088,0.655560589065514,"stealnb_ltav","tpassonly"
-"11","Full Baseline","MV Histogram",0.0427870958512834,0.94354089089824,"stealnb_ltav","tpcashass"
-"12","Full Baseline","MV Histogram",0.395136372084379,0.659562121254364,"stealnb_ltav","Control"
-"13","Full Baseline","MV Histogram",0.127280474722372,0.611089720240035,"disputes_all_z_ltav","cashassonly"
-"14","Full Baseline","MV Histogram",0.166267462826599,0.45367529065086,"disputes_all_z_ltav","tpassonly"
-"15","Full Baseline","MV Histogram",0.132464080541676,0.516889016066426,"disputes_all_z_ltav","tpcashass"
-"16","Full Baseline","MV Histogram",0.0150747625092928,0.807458967241882,"disputes_all_z_ltav","Control"
-"17","Full Baseline","MV Histogram",0.0446237964522484,0.662332261008159,"carryweapon_ltav","cashassonly"
-"18","Full Baseline","MV Histogram",0.0428000090640755,0.645213495432356,"carryweapon_ltav","tpassonly"
-"19","Full Baseline","MV Histogram",0.0837071118349326,0.33749727972759,"carryweapon_ltav","tpcashass"
-"20","Full Baseline","MV Histogram",0.0340391754021432,0.63222585882928,"carryweapon_ltav","Control"
-"21","Full Baseline","MV Histogram",0.00660977602858668,0.936288112575422,"arrested_ltav","cashassonly"
-"22","Full Baseline","MV Histogram",0.0116140772005459,0.877876555824296,"arrested_ltav","tpassonly"
-"23","Full Baseline","MV Histogram",0.0065340562413036,0.931304300810476,"arrested_ltav","tpcashass"
-"24","Full Baseline","MV Histogram",0.00794535823808196,0.888070292423896,"arrested_ltav","Control"
-"25","Full Baseline","MV Histogram",0.281466914041889,0.33195115297127,"asbhostilstd_ltav","cashassonly"
-"26","Full Baseline","MV Histogram",0.10513798839273,0.750746706249808,"asbhostilstd_ltav","tpassonly"
-"27","Full Baseline","MV Histogram",0.252860998853773,0.392192954029924,"asbhostilstd_ltav","tpcashass"
-"28","Full Baseline","MV Histogram",0.0863966071932155,0.728325774790237,"asbhostilstd_ltav","Control"
-"29","Full Baseline","MV Histogram",0.142772671220547,0.717563629529405,"domabuse_z_ltav","cashassonly"
-"30","Full Baseline","MV Histogram",0.161412953416574,0.60778109539747,"domabuse_z_ltav","tpassonly"
-"31","Full Baseline","MV Histogram",0.0169061211709501,0.959893804902483,"domabuse_z_ltav","tpcashass"
-"32","Full Baseline","MV Histogram",0.0611170611797481,0.764709420903144,"domabuse_z_ltav","Control"
-"33","Full Baseline","Hybrid",0.0610851020671939,0.834305075048521,"fam_asb_lt","cashassonly"
-"34","Full Baseline","Hybrid",0.110254204861053,0.675042445302288,"fam_asb_lt","tpassonly"
-"35","Full Baseline","Hybrid",0.0788467226995756,0.8096797931673,"fam_asb_lt","tpcashass"
-"36","Full Baseline","Hybrid",0.746042921549449,0,"fam_asb_lt","Control"
-"37","Full Baseline","Hybrid",0.0189092229975763,0.834807359614239,"drugssellever_ltav","cashassonly"
-"38","Full Baseline","Hybrid",0.00605935853209372,0.891484830316533,"drugssellever_ltav","tpassonly"
-"39","Full Baseline","Hybrid",0.0248884347506499,0.799399856164283,"drugssellever_ltav","tpcashass"
-"40","Full Baseline","Hybrid",0.155812443636103,0,"drugssellever_ltav","Control"
-"41","Full Baseline","Hybrid",0.14002416861294,0.907229456455014,"stealnb_ltav","cashassonly"
-"42","Full Baseline","Hybrid",0.0223458661019551,0.888723281311884,"stealnb_ltav","tpassonly"
-"43","Full Baseline","Hybrid",0.514651688782005,0.692904191705747,"stealnb_ltav","tpcashass"
-"44","Full Baseline","Hybrid",4.60999613592386,0,"stealnb_ltav","Control"
-"45","Full Baseline","Hybrid",0.0508143842781453,0.857464408218834,"disputes_all_z_ltav","cashassonly"
-"46","Full Baseline","Hybrid",0.0503653926331964,0.856671270477121,"disputes_all_z_ltav","tpassonly"
-"47","Full Baseline","Hybrid",0.00384740068328954,0.900301239668132,"disputes_all_z_ltav","tpcashass"
-"48","Full Baseline","Hybrid",0.193304194799686,0.0898785814752593,"disputes_all_z_ltav","Control"
-"49","Full Baseline","Hybrid",0.0430104003147963,0.659685408066309,"carryweapon_ltav","cashassonly"
-"50","Full Baseline","Hybrid",0.0310010912861555,0.734499989107118,"carryweapon_ltav","tpassonly"
-"51","Full Baseline","Hybrid",0.0415619895710236,0.714062396972318,"carryweapon_ltav","tpcashass"
-"52","Full Baseline","Hybrid",0.0284566630703352,0.690058108742144,"carryweapon_ltav","Control"
-"53","Full Baseline","Hybrid",0.0185253055632673,0.805626789406322,"arrested_ltav","cashassonly"
-"54","Full Baseline","Hybrid",0.0050383780434583,0.93416906089902,"arrested_ltav","tpassonly"
-"55","Full Baseline","Hybrid",0.0136065172854466,0.883930074582241,"arrested_ltav","tpcashass"
-"56","Full Baseline","Hybrid",0.0891479587576634,0,"arrested_ltav","Control"
-"57","Full Baseline","Hybrid",0.0104121165941861,0.931071706027089,"asbhostilstd_ltav","cashassonly"
-"58","Full Baseline","Hybrid",0.0285761206069149,0.910072075568801,"asbhostilstd_ltav","tpassonly"
-"59","Full Baseline","Hybrid",0.0113590716723721,0.926518288088604,"asbhostilstd_ltav","tpcashass"
-"60","Full Baseline","Hybrid",0.673746996990155,0,"asbhostilstd_ltav","Control"
-"61","Full Baseline","Hybrid",0.168354938528015,0.584041173527056,"domabuse_z_ltav","cashassonly"
-"62","Full Baseline","Hybrid",0.129798792630306,0.641994347536674,"domabuse_z_ltav","tpassonly"
-"63","Full Baseline","Hybrid",0.25864293917424,0.408013088001086,"domabuse_z_ltav","tpcashass"
-"64","Full Baseline","Hybrid",0.169174889092573,0.330230005628884,"domabuse_z_ltav","Control"
-"65","Subset","MV Histogram",0.285333822279596,0.271381477264863,"fam_asb_lt","cashassonly"
-"66","Subset","MV Histogram",0.190217914607977,0.468187669400426,"fam_asb_lt","tpassonly"
-"67","Subset","MV Histogram",0.293343447530348,0.0963713660865267,"fam_asb_lt","tpcashass"
-"68","Subset","MV Histogram",0.00303587347235387,0.967894099686483,"fam_asb_lt","Control"
-"69","Subset","MV Histogram",0.0560658908494833,0.518658075493871,"drugssellever_ltav","cashassonly"
-"70","Subset","MV Histogram",0.0466852571201585,0.566219861380012,"drugssellever_ltav","tpassonly"
-"71","Subset","MV Histogram",0.0711617370707699,0.317574589862442,"drugssellever_ltav","tpcashass"
-"72","Subset","MV Histogram",0.000267168478765928,0.982278025328385,"drugssellever_ltav","Control"
-"73","Subset","MV Histogram",0.632879464360779,0.601054586083371,"stealnb_ltav","cashassonly"
-"74","Subset","MV Histogram",0.175878032641423,0.888240627624987,"stealnb_ltav","tpassonly"
-"75","Subset","MV Histogram",0.813597220421031,0.489128761522879,"stealnb_ltav","tpcashass"
-"76","Subset","MV Histogram",0.395136372084379,0.659562121254364,"stealnb_ltav","Control"
-"77","Subset","MV Histogram",0.266817521872012,0.258419800043263,"disputes_all_z_ltav","cashassonly"
-"78","Subset","MV Histogram",0.201318944816286,0.358067593295366,"disputes_all_z_ltav","tpassonly"
-"79","Subset","MV Histogram",0.0988260884138072,0.617647393575892,"disputes_all_z_ltav","tpcashass"
-"80","Subset","MV Histogram",0.0150747625092928,0.807458967241882,"disputes_all_z_ltav","Control"
-"81","Subset","MV Histogram",0.0689621113272263,0.479116634603287,"carryweapon_ltav","cashassonly"
-"82","Subset","MV Histogram",0.0483856192737854,0.58892939044437,"carryweapon_ltav","tpassonly"
-"83","Subset","MV Histogram",0.092185899184879,0.245756142232208,"carryweapon_ltav","tpcashass"
-"84","Subset","MV Histogram",0.0340391754021432,0.63222585882928,"carryweapon_ltav","Control"
-"85","Subset","MV Histogram",0.0419819994622026,0.588498097892481,"arrested_ltav","cashassonly"
-"86","Subset","MV Histogram",0.022967408903272,0.758546650461922,"arrested_ltav","tpassonly"
-"87","Subset","MV Histogram",0.024928815005754,0.716560387614567,"arrested_ltav","tpcashass"
-"88","Subset","MV Histogram",0.00794535823808196,0.888070292423896,"arrested_ltav","Control"
-"89","Subset","MV Histogram",0.0965007142990527,0.759328348407411,"asbhostilstd_ltav","cashassonly"
-"90","Subset","MV Histogram",0.10737678670532,0.746581295919605,"asbhostilstd_ltav","tpassonly"
-"91","Subset","MV Histogram",0.242108024028445,0.419926698877081,"asbhostilstd_ltav","tpcashass"
-"92","Subset","MV Histogram",0.0863966071932155,0.728325774790237,"asbhostilstd_ltav","Control"
-"93","Subset","MV Histogram",0.157398826693275,0.628477657441489,"domabuse_z_ltav","cashassonly"
-"94","Subset","MV Histogram",0.147351924679482,0.613818937215832,"domabuse_z_ltav","tpassonly"
-"95","Subset","MV Histogram",0.0862495014519551,0.781869154653429,"domabuse_z_ltav","tpcashass"
-"96","Subset","MV Histogram",0.0611170611797481,0.764709420903144,"domabuse_z_ltav","Control"
-"97","Subset","Hybrid",0.0292490729628832,0.902086036146729,"fam_asb_lt","cashassonly"
-"98","Subset","Hybrid",0.0226666130326286,0.935704886637844,"fam_asb_lt","tpassonly"
-"99","Subset","Hybrid",0.113677136866167,0.716594190614854,"fam_asb_lt","tpcashass"
-"100","Subset","Hybrid",0.980181762201982,0,"fam_asb_lt","Control"
-"101","Subset","Hybrid",0.000718422785798381,0.889007770200052,"drugssellever_ltav","cashassonly"
-"102","Subset","Hybrid",0.00283395925379245,0.891017899841038,"drugssellever_ltav","tpassonly"
-"103","Subset","Hybrid",0.0191088813722026,0.846392687000945,"drugssellever_ltav","tpcashass"
-"104","Subset","Hybrid",0.188511949483033,0,"drugssellever_ltav","Control"
-"105","Subset","Hybrid",0.0381641991189104,0.950682511632273,"stealnb_ltav","cashassonly"
-"106","Subset","Hybrid",0.0049111988987216,0.934750856627968,"stealnb_ltav","tpassonly"
-"107","Subset","Hybrid",0.043539130756845,0.867395706512101,"stealnb_ltav","tpcashass"
-"108","Subset","Hybrid",5.59109815195824,0,"stealnb_ltav","Control"
-"109","Subset","Hybrid",0.0505897831326041,0.83738261486041,"disputes_all_z_ltav","cashassonly"
-"110","Subset","Hybrid",0.0669017288721918,0.795937620117583,"disputes_all_z_ltav","tpassonly"
-"111","Subset","Hybrid",0.161841840148818,0.520728821612629,"disputes_all_z_ltav","tpcashass"
-"112","Subset","Hybrid",0.0488707677533461,0.760965792144021,"disputes_all_z_ltav","Control"
-"113","Subset","Hybrid",0.00503847330302966,0.896993263124235,"carryweapon_ltav","cashassonly"
-"114","Subset","Hybrid",0.0310587901515217,0.734826463714858,"carryweapon_ltav","tpassonly"
-"115","Subset","Hybrid",0.0345735562423693,0.762613997367566,"carryweapon_ltav","tpcashass"
-"116","Subset","Hybrid",0.145827436417591,0,"carryweapon_ltav","Control"
-"117","Subset","Hybrid",0.00102882997124449,0.904398912482281,"arrested_ltav","cashassonly"
-"118","Subset","Hybrid",0.00154879203143947,0.927386608168159,"arrested_ltav","tpassonly"
-"119","Subset","Hybrid",0.0192677934251262,0.833019041596261,"arrested_ltav","tpcashass"
-"120","Subset","Hybrid",0.119181331240862,0,"arrested_ltav","Control"
-"121","Subset","Hybrid",0.149766319198829,0.61471238451529,"asbhostilstd_ltav","cashassonly"
-"122","Subset","Hybrid",0.145052598693279,0.637127091426878,"asbhostilstd_ltav","tpassonly"
-"123","Subset","Hybrid",0.16443322672655,0.659574363501577,"asbhostilstd_ltav","tpcashass"
-"124","Subset","Hybrid",0.717353016141491,0,"asbhostilstd_ltav","Control"
-"125","Subset","Hybrid",0.023225167322058,0.869447825092908,"domabuse_z_ltav","cashassonly"
-"126","Subset","Hybrid",0.0511492973947021,0.860755780471292,"domabuse_z_ltav","tpassonly"
-"127","Subset","Hybrid",0.174487201118585,0.606946234454832,"domabuse_z_ltav","tpcashass"
-"128","Subset","Hybrid",0.0382862553641856,0.852987030920549,"domabuse_z_ltav","Control"
-"129","Subset","GenM-1",0.0234661054173377,0.514348697369065,"fam_asb_lt","cashassonly"
-"130","Subset","GenM-1",23.6373819654957,0,"fam_asb_lt","tpassonly"
-"131","Subset","GenM-1",5.94163784323609,0,"fam_asb_lt","tpcashass"
-"132","Subset","GenM-1",13.9325802569469,0,"fam_asb_lt","Control"
-"133","Subset","GenM-1",0.189081031577422,0,"drugssellever_ltav","cashassonly"
-"134","Subset","GenM-1",46.5554380548761,0,"drugssellever_ltav","tpassonly"
-"135","Subset","GenM-1",0.0407241454930743,0.544709362264726,"drugssellever_ltav","tpcashass"
-"136","Subset","GenM-1",27.8794995709334,0,"drugssellever_ltav","Control"
-"137","Subset","GenM-1",0.469810487689775,0.507122753583732,"stealnb_ltav","cashassonly"
-"138","Subset","GenM-1",11.2675007562174,0,"stealnb_ltav","tpassonly"
-"139","Subset","GenM-1",0.138506506221349,0.511074809719438,"stealnb_ltav","tpcashass"
-"140","Subset","GenM-1",831.742657709246,0,"stealnb_ltav","Control"
-"141","Subset","GenM-1",21.0223662831512,0,"disputes_all_z_ltav","cashassonly"
-"142","Subset","GenM-1",41.1435231620939,0,"disputes_all_z_ltav","tpassonly"
-"143","Subset","GenM-1",17.8181130323332,0,"disputes_all_z_ltav","tpcashass"
-"144","Subset","GenM-1",30.8939079127091,0,"disputes_all_z_ltav","Control"
-"145","Subset","GenM-1",42.8533279583554,0,"carryweapon_ltav","cashassonly"
-"146","Subset","GenM-1",0.282569452583765,0,"carryweapon_ltav","tpassonly"
-"147","Subset","GenM-1",0.0252419452678364,0.535319595003131,"carryweapon_ltav","tpcashass"
-"148","Subset","GenM-1",3.13153526732716,0,"carryweapon_ltav","Control"
-"149","Subset","GenM-1",48.1354577630788,0,"arrested_ltav","cashassonly"
-"150","Subset","GenM-1",0.452210922871879,0,"arrested_ltav","tpassonly"
-"151","Subset","GenM-1",0.163339237970979,0,"arrested_ltav","tpcashass"
-"152","Subset","GenM-1",15.861972442503,0,"arrested_ltav","Control"
-"153","Subset","GenM-1",0.22678177731503,0,"asbhostilstd_ltav","cashassonly"
-"154","Subset","GenM-1",0.115014469815731,0.514197196049297,"asbhostilstd_ltav","tpassonly"
-"155","Subset","GenM-1",9.3455146454712,0,"asbhostilstd_ltav","tpcashass"
-"156","Subset","GenM-1",415.363630842096,0,"asbhostilstd_ltav","Control"
-"157","Subset","GenM-1",0.183963634771425,0.500000000001362,"domabuse_z_ltav","cashassonly"
-"158","Subset","GenM-1",0.361311810362794,0,"domabuse_z_ltav","tpassonly"
-"159","Subset","GenM-1",0.731851476525597,0,"domabuse_z_ltav","tpcashass"
-"160","Subset","GenM-1",1694.53686390967,0,"domabuse_z_ltav","Control"
-"161","Subset","GenM-2",0.393900063826276,0,"fam_asb_lt","cashassonly"
-"162","Subset","GenM-2",0.0135234848459963,0.500000000000025,"fam_asb_lt","tpassonly"
-"163","Subset","GenM-2",0.125622696732329,0.500000000000034,"fam_asb_lt","tpcashass"
-"164","Subset","GenM-2",13.5702809095442,0,"fam_asb_lt","Control"
-"165","Subset","GenM-2",0.217842955071521,0,"drugssellever_ltav","cashassonly"
-"166","Subset","GenM-2",0.059360219077436,0,"drugssellever_ltav","tpassonly"
-"167","Subset","GenM-2",32.399733081906,0,"drugssellever_ltav","tpcashass"
-"168","Subset","GenM-2",56.5652587444575,0,"drugssellever_ltav","Control"
-"169","Subset","GenM-2",3.80821672858455,0,"stealnb_ltav","cashassonly"
-"170","Subset","GenM-2",0.740328127548314,0.50733507557421,"stealnb_ltav","tpassonly"
-"171","Subset","GenM-2",0.411294569523899,0.511570391769592,"stealnb_ltav","tpcashass"
-"172","Subset","GenM-2",0.753769334892386,0.639685263263885,"stealnb_ltav","Control"
-"173","Subset","GenM-2",0.0205703113351086,0.512177649575089,"disputes_all_z_ltav","cashassonly"
-"174","Subset","GenM-2",0.0180662542949383,0.513676268359428,"disputes_all_z_ltav","tpassonly"
-"175","Subset","GenM-2",0.213480971337371,0,"disputes_all_z_ltav","tpcashass"
-"176","Subset","GenM-2",370.921270786179,0,"disputes_all_z_ltav","Control"
-"177","Subset","GenM-2",0.0370981118107691,0.526142937172594,"carryweapon_ltav","cashassonly"
-"178","Subset","GenM-2",0.0609655790392865,0.26261926798052,"carryweapon_ltav","tpassonly"
-"179","Subset","GenM-2",0.0631083180884616,0.333588328437488,"carryweapon_ltav","tpcashass"
-"180","Subset","GenM-2",357.450515099736,0,"carryweapon_ltav","Control"
-"181","Subset","GenM-2",0.020380420729289,0.528507914469429,"arrested_ltav","cashassonly"
-"182","Subset","GenM-2",0.00355396680055975,0.528836196724053,"arrested_ltav","tpassonly"
-"183","Subset","GenM-2",16.5218062073416,0,"arrested_ltav","tpcashass"
-"184","Subset","GenM-2",0.528543563168806,0,"arrested_ltav","Control"
-"185","Subset","GenM-2",34.7437835433109,0,"asbhostilstd_ltav","cashassonly"
-"186","Subset","GenM-2",8.49817809613713,0,"asbhostilstd_ltav","tpassonly"
-"187","Subset","GenM-2",0.551555896897486,0,"asbhostilstd_ltav","tpcashass"
-"188","Subset","GenM-2",380.824184750775,0,"asbhostilstd_ltav","Control"
-"189","Subset","GenM-2",2.23351594021565,0,"domabuse_z_ltav","cashassonly"
-"190","Subset","GenM-2",0.181217277939589,0.513499793720096,"domabuse_z_ltav","tpassonly"
-"191","Subset","GenM-2",0.0175603046648198,0.518039488867831,"domabuse_z_ltav","tpcashass"
-"192","Subset","GenM-2",1316.8417666385,0,"domabuse_z_ltav","Control"
-"193","Subset","GenM-9",0.0265397409098053,0.514158697397883,"fam_asb_lt","cashassonly"
-"194","Subset","GenM-9",0.0254273149078573,0.515205123047435,"fam_asb_lt","tpassonly"
-"195","Subset","GenM-9",0.127689410698187,0.524050722950562,"fam_asb_lt","tpcashass"
-"196","Subset","GenM-9",1.68995175686984,0,"fam_asb_lt","Control"
-"197","Subset","GenM-9",0.044623880049899,0.525428491673047,"drugssellever_ltav","cashassonly"
-"198","Subset","GenM-9",0.025471709538484,0.526610759063492,"drugssellever_ltav","tpassonly"
-"199","Subset","GenM-9",0.730177007568396,0,"drugssellever_ltav","tpcashass"
-"200","Subset","GenM-9",1239.75735479697,0,"drugssellever_ltav","Control"
-"201","Subset","GenM-9",0.562730629789469,0.507548851391859,"stealnb_ltav","cashassonly"
-"202","Subset","GenM-9",0.553364444655192,0.507619253446216,"stealnb_ltav","tpassonly"
-"203","Subset","GenM-9",2.03944054154906,0,"stealnb_ltav","tpcashass"
-"204","Subset","GenM-9",6.64145235615381,0,"stealnb_ltav","Control"
-"205","Subset","GenM-9",0.0112615642106287,0.513610085387257,"disputes_all_z_ltav","cashassonly"
-"206","Subset","GenM-9",0.0983345625501789,0.515286346625722,"disputes_all_z_ltav","tpassonly"
-"207","Subset","GenM-9",0.0389627227902354,0.525262339748182,"disputes_all_z_ltav","tpcashass"
-"208","Subset","GenM-9",27.8024477604826,0,"disputes_all_z_ltav","Control"
-"209","Subset","GenM-9",0.0371709330145,0.524977637649523,"carryweapon_ltav","cashassonly"
-"210","Subset","GenM-9",0.0156225146716352,0.527770492635205,"carryweapon_ltav","tpassonly"
-"211","Subset","GenM-9",0.00933527561102658,0.53626491634249,"carryweapon_ltav","tpcashass"
-"212","Subset","GenM-9",348.680583121724,0,"carryweapon_ltav","Control"
-"213","Subset","GenM-9",0.0174828528818931,0.528739389881751,"arrested_ltav","cashassonly"
-"214","Subset","GenM-9",0.0811980881732273,0,"arrested_ltav","tpassonly"
-"215","Subset","GenM-9",0.00616323947379669,0.544318735732938,"arrested_ltav","tpcashass"
-"216","Subset","GenM-9",43.1925443359177,0,"arrested_ltav","Control"
-"217","Subset","GenM-9",0.042137062165637,0.514650873025885,"asbhostilstd_ltav","cashassonly"
-"218","Subset","GenM-9",0.0625347119817897,0.513452027606759,"asbhostilstd_ltav","tpassonly"
-"219","Subset","GenM-9",0.0140007615149987,0.519960155863691,"asbhostilstd_ltav","tpcashass"
-"220","Subset","GenM-9",3.97665751899549,0.513364327150354,"asbhostilstd_ltav","Control"
-"221","Subset","GenM-9",0.150683300952371,0.500000000001422,"domabuse_z_ltav","cashassonly"
-"222","Subset","GenM-9",36.3381461237676,0,"domabuse_z_ltav","tpassonly"
-"223","Subset","GenM-9",0.0864740010915644,0.500000000002219,"domabuse_z_ltav","tpcashass"
-"224","Subset","GenM-9",1236.48075227685,0,"domabuse_z_ltav","Control"
-"225","Reduced Subset","MV Histogram",0.218065607915838,0.456960169639641,"fam_asb_lt","cashassonly"
-"226","Reduced Subset","MV Histogram",0.144383855642466,0.597523342270634,"fam_asb_lt","tpassonly"
-"227","Reduced Subset","MV Histogram",0.211910357793389,0.345113325499059,"fam_asb_lt","tpcashass"
-"228","Reduced Subset","MV Histogram",0.00303587347235387,0.967894099686483,"fam_asb_lt","Control"
-"229","Reduced Subset","MV Histogram",0.0466582044608581,0.600442479805569,"drugssellever_ltav","cashassonly"
-"230","Reduced Subset","MV Histogram",0.0403773981496893,0.622724986104186,"drugssellever_ltav","tpassonly"
-"231","Reduced Subset","MV Histogram",0.0590731888437737,0.438288244391664,"drugssellever_ltav","tpcashass"
-"232","Reduced Subset","MV Histogram",0.000267168478765928,0.982278025328385,"drugssellever_ltav","Control"
-"233","Reduced Subset","MV Histogram",0.436946744470477,0.730963678964506,"stealnb_ltav","cashassonly"
-"234","Reduced Subset","MV Histogram",0.2966880457249,0.809768458598175,"stealnb_ltav","tpassonly"
-"235","Reduced Subset","MV Histogram",0.587967692227689,0.634989070811006,"stealnb_ltav","tpcashass"
-"236","Reduced Subset","MV Histogram",0.395136372084379,0.659562121254364,"stealnb_ltav","Control"
-"237","Reduced Subset","MV Histogram",0.249503254450613,0.313707245069215,"disputes_all_z_ltav","cashassonly"
-"238","Reduced Subset","MV Histogram",0.188154883834118,0.398283193719319,"disputes_all_z_ltav","tpassonly"
-"239","Reduced Subset","MV Histogram",0.0862658308453426,0.675641354306516,"disputes_all_z_ltav","tpcashass"
-"240","Reduced Subset","MV Histogram",0.0150747625092928,0.807458967241882,"disputes_all_z_ltav","Control"
-"241","Reduced Subset","MV Histogram",0.0510277394976474,0.619776288711577,"carryweapon_ltav","cashassonly"
-"242","Reduced Subset","MV Histogram",0.0363568140918932,0.696780184662668,"carryweapon_ltav","tpassonly"
-"243","Reduced Subset","MV Histogram",0.0663805320200275,0.461330257658451,"carryweapon_ltav","tpcashass"
-"244","Reduced Subset","MV Histogram",0.0340391754021432,0.63222585882928,"carryweapon_ltav","Control"
-"245","Reduced Subset","MV Histogram",0.027412958857364,0.732741138539322,"arrested_ltav","cashassonly"
-"246","Reduced Subset","MV Histogram",0.0123557327593048,0.869289036183005,"arrested_ltav","tpassonly"
-"247","Reduced Subset","MV Histogram",0.0114418207527961,0.869359367099237,"arrested_ltav","tpcashass"
-"248","Reduced Subset","MV Histogram",0.00794535823808196,0.888070292423896,"arrested_ltav","Control"
-"249","Reduced Subset","MV Histogram",0.00674331021912368,0.973459360527742,"asbhostilstd_ltav","cashassonly"
-"250","Reduced Subset","MV Histogram",0.0458059467189368,0.892708262723627,"asbhostilstd_ltav","tpassonly"
-"251","Reduced Subset","MV Histogram",0.117012363369331,0.71903506871154,"asbhostilstd_ltav","tpcashass"
-"252","Reduced Subset","MV Histogram",0.0863966071932155,0.728325774790237,"asbhostilstd_ltav","Control"
-"253","Reduced Subset","MV Histogram",0.140577732495031,0.664213364056815,"domabuse_z_ltav","cashassonly"
-"254","Reduced Subset","MV Histogram",0.140899544866481,0.624568245077142,"domabuse_z_ltav","tpassonly"
-"255","Reduced Subset","MV Histogram",0.0591152923649461,0.848816233239023,"domabuse_z_ltav","tpcashass"
-"256","Reduced Subset","MV Histogram",0.0611170611797481,0.764709420903144,"domabuse_z_ltav","Control"
-"257","Reduced Subset","Hybrid",0.0080300368160888,0.903228151004907,"fam_asb_lt","cashassonly"
-"258","Reduced Subset","Hybrid",0.00264617457971565,0.932629670396886,"fam_asb_lt","tpassonly"
-"259","Reduced Subset","Hybrid",0.04841637795423,0.867692829144158,"fam_asb_lt","tpcashass"
-"260","Reduced Subset","Hybrid",0.999181810187002,0,"fam_asb_lt","Control"
-"261","Reduced Subset","Hybrid",0.0113088350835215,0.902507548184926,"drugssellever_ltav","cashassonly"
-"262","Reduced Subset","Hybrid",0.00252226480833181,0.930355835833374,"drugssellever_ltav","tpassonly"
-"263","Reduced Subset","Hybrid",0.0185518602733211,0.858201062577753,"drugssellever_ltav","tpcashass"
-"264","Reduced Subset","Hybrid",0.197760043163733,0,"drugssellever_ltav","Control"
-"265","Reduced Subset","Hybrid",0.0439473559466253,0.929041031250764,"stealnb_ltav","cashassonly"
-"266","Reduced Subset","Hybrid",0.216520901622157,0.851324290242568,"stealnb_ltav","tpassonly"
-"267","Reduced Subset","Hybrid",0.14304959167457,0.867218600596781,"stealnb_ltav","tpcashass"
-"268","Reduced Subset","Hybrid",5.50620268215252,0,"stealnb_ltav","Control"
-"269","Reduced Subset","Hybrid",0.138816446955383,0.587828919596419,"disputes_all_z_ltav","cashassonly"
-"270","Reduced Subset","Hybrid",0.0509089891636195,0.850472132964124,"disputes_all_z_ltav","tpassonly"
-"271","Reduced Subset","Hybrid",0.121491263375902,0.643991542105608,"disputes_all_z_ltav","tpcashass"
-"272","Reduced Subset","Hybrid",0.167624140977268,0.176523373342735,"disputes_all_z_ltav","Control"
-"273","Reduced Subset","Hybrid",0.00825060532880788,0.898184457122435,"carryweapon_ltav","cashassonly"
-"274","Reduced Subset","Hybrid",0.0250178190306209,0.78790323417375,"carryweapon_ltav","tpassonly"
-"275","Reduced Subset","Hybrid",0.00330887227323143,0.919318765187497,"carryweapon_ltav","tpcashass"
-"276","Reduced Subset","Hybrid",0.165804658489257,0,"carryweapon_ltav","Control"
-"277","Reduced Subset","Hybrid",0.0169872098669564,0.820380908424833,"arrested_ltav","cashassonly"
-"278","Reduced Subset","Hybrid",0.0112324831365524,0.878469793727856,"arrested_ltav","tpassonly"
-"279","Reduced Subset","Hybrid",0.00945838422069441,0.889790521026942,"arrested_ltav","tpcashass"
-"280","Reduced Subset","Hybrid",0.123263760968179,0,"arrested_ltav","Control"
-"281","Reduced Subset","Hybrid",0.030019355206913,0.926152440769062,"asbhostilstd_ltav","cashassonly"
-"282","Reduced Subset","Hybrid",0.0921569760577774,0.772916576323688,"asbhostilstd_ltav","tpassonly"
-"283","Reduced Subset","Hybrid",0.0676342571930135,0.862693891753353,"asbhostilstd_ltav","tpcashass"
-"284","Reduced Subset","Hybrid",0.743609739623347,0,"asbhostilstd_ltav","Control"
-"285","Reduced Subset","Hybrid",0.159669993713072,0.593593591979548,"domabuse_z_ltav","cashassonly"
-"286","Reduced Subset","Hybrid",0.0115617218053872,0.969313535924453,"domabuse_z_ltav","tpassonly"
-"287","Reduced Subset","Hybrid",0.0590066820130153,0.877110829631523,"domabuse_z_ltav","tpcashass"
-"288","Reduced Subset","Hybrid",0.0800751087330775,0.696314555809864,"domabuse_z_ltav","Control"
-"289","Reduced Subset","GenM-1",0.0130407486780595,0.513554817502521,"fam_asb_lt","cashassonly"
-"290","Reduced Subset","GenM-1",0.282010962123154,0,"fam_asb_lt","tpassonly"
-"291","Reduced Subset","GenM-1",0.0624934655151909,0.522575133155683,"fam_asb_lt","tpcashass"
-"292","Reduced Subset","GenM-1",78.2685904989341,0,"fam_asb_lt","Control"
-"293","Reduced Subset","GenM-1",45.5357320857811,0,"drugssellever_ltav","cashassonly"
-"294","Reduced Subset","GenM-1",0.0157744791229093,0.526915087763097,"drugssellever_ltav","tpassonly"
-"295","Reduced Subset","GenM-1",28.2115930027054,0,"drugssellever_ltav","tpcashass"
-"296","Reduced Subset","GenM-1",1228.08983158702,0,"drugssellever_ltav","Control"
-"297","Reduced Subset","GenM-1",4.59630564479195,0,"stealnb_ltav","cashassonly"
-"298","Reduced Subset","GenM-1",0.00516986677440401,0.509427936435749,"stealnb_ltav","tpassonly"
-"299","Reduced Subset","GenM-1",0.636281746604815,0.514310379053979,"stealnb_ltav","tpcashass"
-"300","Reduced Subset","GenM-1",196.452888185645,0,"stealnb_ltav","Control"
-"301","Reduced Subset","GenM-1",0.0692024581478413,0.511161448768141,"disputes_all_z_ltav","cashassonly"
-"302","Reduced Subset","GenM-1",36.3488194705344,0,"disputes_all_z_ltav","tpassonly"
-"303","Reduced Subset","GenM-1",36.4680032220716,0,"disputes_all_z_ltav","tpcashass"
-"304","Reduced Subset","GenM-1",15.59813596742,0,"disputes_all_z_ltav","Control"
-"305","Reduced Subset","GenM-1",0.0209733573833291,0.511589507074317,"carryweapon_ltav","cashassonly"
-"306","Reduced Subset","GenM-1",0.00927012955017704,0.513004089946511,"carryweapon_ltav","tpassonly"
-"307","Reduced Subset","GenM-1",19.9137946833637,0,"carryweapon_ltav","tpcashass"
-"308","Reduced Subset","GenM-1",8.24759316593131,0,"carryweapon_ltav","Control"
-"309","Reduced Subset","GenM-1",0.049294810434399,0.295536724640894,"arrested_ltav","cashassonly"
-"310","Reduced Subset","GenM-1",0.0365113326539114,0.538974724781929,"arrested_ltav","tpassonly"
-"311","Reduced Subset","GenM-1",14.2627559297326,0,"arrested_ltav","tpcashass"
-"312","Reduced Subset","GenM-1",24.8336002252834,0,"arrested_ltav","Control"
-"313","Reduced Subset","GenM-1",35.5471109130788,0,"asbhostilstd_ltav","cashassonly"
-"314","Reduced Subset","GenM-1",0.0726467298168364,0.513333752372962,"asbhostilstd_ltav","tpassonly"
-"315","Reduced Subset","GenM-1",44.6200732804207,0,"asbhostilstd_ltav","tpcashass"
-"316","Reduced Subset","GenM-1",44.0616653671836,0,"asbhostilstd_ltav","Control"
-"317","Reduced Subset","GenM-1",2.53827133043397,0,"domabuse_z_ltav","cashassonly"
-"318","Reduced Subset","GenM-1",0.00585478836832595,0.519004461644175,"domabuse_z_ltav","tpassonly"
-"319","Reduced Subset","GenM-1",56.6450888089666,0,"domabuse_z_ltav","tpcashass"
-"320","Reduced Subset","GenM-1",5.39187965574063,0,"domabuse_z_ltav","Control"
-"321","Reduced Subset","GenM-2",0.759999162552784,0,"fam_asb_lt","cashassonly"
-"322","Reduced Subset","GenM-2",21.3988417400556,0,"fam_asb_lt","tpassonly"
-"323","Reduced Subset","GenM-2",21.5835919353988,0,"fam_asb_lt","tpcashass"
-"324","Reduced Subset","GenM-2",35.1978208344879,0,"fam_asb_lt","Control"
-"325","Reduced Subset","GenM-2",0.075646735314402,0,"drugssellever_ltav","cashassonly"
-"326","Reduced Subset","GenM-2",0.197502223795824,0,"drugssellever_ltav","tpassonly"
-"327","Reduced Subset","GenM-2",3.85514643363129,0,"drugssellever_ltav","tpcashass"
-"328","Reduced Subset","GenM-2",17.1175488123938,0,"drugssellever_ltav","Control"
-"329","Reduced Subset","GenM-2",6.44152136078767,0,"stealnb_ltav","cashassonly"
-"330","Reduced Subset","GenM-2",0.419465097898108,0.506787176530389,"stealnb_ltav","tpassonly"
-"331","Reduced Subset","GenM-2",58.6278426885182,0,"stealnb_ltav","tpcashass"
-"332","Reduced Subset","GenM-2",6.58713408323631,0,"stealnb_ltav","Control"
-"333","Reduced Subset","GenM-2",0.094914179450805,0.513810469062714,"disputes_all_z_ltav","cashassonly"
-"334","Reduced Subset","GenM-2",20.8543726473284,0,"disputes_all_z_ltav","tpassonly"
-"335","Reduced Subset","GenM-2",0.0620095668999189,0.524843217070736,"disputes_all_z_ltav","tpcashass"
-"336","Reduced Subset","GenM-2",16.1968960243902,0,"disputes_all_z_ltav","Control"
-"337","Reduced Subset","GenM-2",0.999107637669053,0,"carryweapon_ltav","cashassonly"
-"338","Reduced Subset","GenM-2",0.0282327557516326,0.524576778222204,"carryweapon_ltav","tpassonly"
-"339","Reduced Subset","GenM-2",1.13432310769398,0,"carryweapon_ltav","tpcashass"
-"340","Reduced Subset","GenM-2",1295.89167884717,0,"carryweapon_ltav","Control"
-"341","Reduced Subset","GenM-2",0.0488750316970026,0.33297469323444,"arrested_ltav","cashassonly"
-"342","Reduced Subset","GenM-2",0.0746706953964115,0,"arrested_ltav","tpassonly"
-"343","Reduced Subset","GenM-2",0.130562384887788,0,"arrested_ltav","tpcashass"
-"344","Reduced Subset","GenM-2",35.5730485698245,0,"arrested_ltav","Control"
-"345","Reduced Subset","GenM-2",0.00430111778011696,0.515199183522181,"asbhostilstd_ltav","cashassonly"
-"346","Reduced Subset","GenM-2",0.0162237395682825,0.513513655377952,"asbhostilstd_ltav","tpassonly"
-"347","Reduced Subset","GenM-2",0.312444555595681,0,"asbhostilstd_ltav","tpcashass"
-"348","Reduced Subset","GenM-2",21.7641184986603,0,"asbhostilstd_ltav","Control"
-"349","Reduced Subset","GenM-2",0.373936243775471,0,"domabuse_z_ltav","cashassonly"
-"350","Reduced Subset","GenM-2",0.165716393921114,0.513995023571557,"domabuse_z_ltav","tpassonly"
-"351","Reduced Subset","GenM-2",38.391267996372,0,"domabuse_z_ltav","tpcashass"
-"352","Reduced Subset","GenM-2",1227.77973435251,0,"domabuse_z_ltav","Control"
-"353","Reduced Subset","GenM-9",0.133027430767681,0.512812999594491,"fam_asb_lt","cashassonly"
-"354","Reduced Subset","GenM-9",0.0327733556153143,0.514120086436354,"fam_asb_lt","tpassonly"
-"355","Reduced Subset","GenM-9",0.0576838820894761,0.522482809590577,"fam_asb_lt","tpcashass"
-"356","Reduced Subset","GenM-9",6.15419136782384,0,"fam_asb_lt","Control"
-"357","Reduced Subset","GenM-9",46.459346793135,0,"drugssellever_ltav","cashassonly"
-"358","Reduced Subset","GenM-9",0.00215468590478533,0.527606952906608,"drugssellever_ltav","tpassonly"
-"359","Reduced Subset","GenM-9",0.292704752509199,0,"drugssellever_ltav","tpcashass"
-"360","Reduced Subset","GenM-9",5.06647327118172,0,"drugssellever_ltav","Control"
-"361","Reduced Subset","GenM-9",0.762713367333914,0,"stealnb_ltav","cashassonly"
-"362","Reduced Subset","GenM-9",0.282418440470289,0.507576460997003,"stealnb_ltav","tpassonly"
-"363","Reduced Subset","GenM-9",0.451740831022969,0.511361973292571,"stealnb_ltav","tpcashass"
-"364","Reduced Subset","GenM-9",6.76524799804992,0,"stealnb_ltav","Control"
-"365","Reduced Subset","GenM-9",0.0694855156212987,0.512811111519972,"disputes_all_z_ltav","cashassonly"
-"366","Reduced Subset","GenM-9",0.0173108228614588,0.514391728265473,"disputes_all_z_ltav","tpassonly"
-"367","Reduced Subset","GenM-9",35.0998007080691,0,"disputes_all_z_ltav","tpcashass"
-"368","Reduced Subset","GenM-9",0.325886638910612,0,"disputes_all_z_ltav","Control"
-"369","Reduced Subset","GenM-9",46.5800077274404,0,"carryweapon_ltav","cashassonly"
-"370","Reduced Subset","GenM-9",0.00517009015781587,0.525005926938283,"carryweapon_ltav","tpassonly"
-"371","Reduced Subset","GenM-9",0.0703949658903776,0,"carryweapon_ltav","tpcashass"
-"372","Reduced Subset","GenM-9",40.9265417937432,0,"carryweapon_ltav","Control"
-"373","Reduced Subset","GenM-9",0.0142308639816497,0.528661498742653,"arrested_ltav","cashassonly"
-"374","Reduced Subset","GenM-9",0.00636266306818251,0.530482274452528,"arrested_ltav","tpassonly"
-"375","Reduced Subset","GenM-9",0.631555866263284,0,"arrested_ltav","tpcashass"
-"376","Reduced Subset","GenM-9",0.284425234743417,0,"arrested_ltav","Control"
-"377","Reduced Subset","GenM-9",0.193832527857624,0.514403537278749,"asbhostilstd_ltav","cashassonly"
-"378","Reduced Subset","GenM-9",35.7351242098798,0,"asbhostilstd_ltav","tpassonly"
-"379","Reduced Subset","GenM-9",0.246061581010048,0,"asbhostilstd_ltav","tpcashass"
-"380","Reduced Subset","GenM-9",7.82266934156714,0,"asbhostilstd_ltav","Control"
-"381","Reduced Subset","GenM-9",0.0424735981619269,0.500000000002168,"domabuse_z_ltav","cashassonly"
-"382","Reduced Subset","GenM-9",0.00246835732679052,0.50000000000251,"domabuse_z_ltav","tpassonly"
-"383","Reduced Subset","GenM-9",0.0559226003164357,0.500000000003263,"domabuse_z_ltav","tpcashass"
-"384","Reduced Subset","GenM-9",1255.123334896,0,"domabuse_z_ltav","Control"
+"covset","treatment","response","method","ci_overlap","absdiff"
+"Full Baseline Covariates","Cash Only","fam_asb_lt","MV Histogram",0.733447102264387,0.0964013182435677
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","MV Histogram",0.869876299629053,0.0462912146125117
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","MV Histogram",0.990656365917996,0.00322687085414558
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","MV Histogram",0.515689276107136,0.0592037177997136
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","MV Histogram",0.838164187017286,0.0210167175712718
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","MV Histogram",0.566939221635396,0.0505632783356079
+"Full Baseline Covariates","Cash Only","stealnb_ltav","MV Histogram",0.923483395955054,0.116208064095237
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","MV Histogram",0.94101641880751,0.0903904928127781
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","MV Histogram",0.944603525852577,0.0785319785675439
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","MV Histogram",0.90312803818674,0.00508805672830599
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","MV Histogram",0.832963412814693,0.0694879032756525
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","MV Histogram",0.701109358140225,0.111264355066056
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","MV Histogram",0.765999883011574,0.0298570495409899
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","MV Histogram",0.7008604729262,0.0384670062479403
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","MV Histogram",0.948381707695317,0.000966086736920016
+"Full Baseline Covariates","Cash Only","arrested_ltav","MV Histogram",0.839464303435903,0.0156542863205581
+"Full Baseline Covariates","Therapy Only","arrested_ltav","MV Histogram",0.972264043431185,0.00264413003459736
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","MV Histogram",0.693820598898892,0.02769436159667
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","MV Histogram",0.860889293318563,0.0560165981608978
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","MV Histogram",0.568446723854247,0.17862490690837
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","MV Histogram",0.426831649845026,0.240459596537952
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","MV Histogram",0.827029118256087,0.0735891443906387
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","MV Histogram",0.99156623201892,0.00330717814971537
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","MV Histogram",0.979983088323762,0.00828126219127419
+"Full Baseline Covariates","Cash Only","fam_asb_lt","Hybrid",0.895800681368655,0.0142257433819309
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","Hybrid",0.903624244187438,0.0349749894466804
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","Hybrid",0.851037878900714,0.0621308009347198
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","Hybrid",0.885687758541503,0.000765368893224191
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","Hybrid",0.929960439739761,0.0031226726948396
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","Hybrid",0.793784182349893,0.0262714397359457
+"Full Baseline Covariates","Cash Only","stealnb_ltav","Hybrid",0.822160916154879,0.25782486423101
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","Hybrid",0.671183498585643,0.471586906774799
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","Hybrid",0.806163011659474,0.328923481816275
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","Hybrid",0.659330055154079,0.109542933902324
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","Hybrid",0.874753440335301,0.00431230400645148
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","Hybrid",0.900778855846445,3.20694747798222e-05
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","Hybrid",0.901416811153205,0.00219793639576745
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","Hybrid",0.894602738286833,0.0125406584967554
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","Hybrid",0.797171285621251,0.0298857189094217
+"Full Baseline Covariates","Cash Only","arrested_ltav","Hybrid",0.606895415815262,0.0360826713177285
+"Full Baseline Covariates","Therapy Only","arrested_ltav","Hybrid",0.616988421099537,0.0344645292917892
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","Hybrid",0.594002157896618,0.0434582437044456
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","Hybrid",0.941250618444194,0.0159726915507125
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","Hybrid",0.71330767629275,0.114549577074361
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","Hybrid",0.551487927843795,0.218026908559318
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","Hybrid",0.898830013029326,0.0382055393036083
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","Hybrid",0.922777388914773,0.0245584255297225
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","Hybrid",0.901382112240652,0.047125758237129
+"Full Baseline Covariates","Cash Only","fam_asb_lt","GenM-1",0.515731127484129,0.00122361146598851
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","GenM-1",0,38.7470476625705
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","GenM-1",0,0.185985427190605
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","GenM-1",0.522146176604987,0.230885884904828
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","GenM-1",0.520876955746537,0.540963474581671
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-1",0.514608988728064,1.27221964076279
+"Full Baseline Covariates","Cash Only","stealnb_ltav","GenM-1",0,0.822739485515191
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","GenM-1",0,2.23863111695825
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","GenM-1",0,17.5020430978266
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","GenM-1",0.517223852069802,0.0818046531412696
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","GenM-1",0,0.200082111474086
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-1",0.529100758238659,0.0585862661967681
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","GenM-1",0,0.214154860628424
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","GenM-1",0,0.127057961132032
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-1",0,5.17848672125896
+"Full Baseline Covariates","Cash Only","arrested_ltav","GenM-1",0,31.8375963253711
+"Full Baseline Covariates","Therapy Only","arrested_ltav","GenM-1",0,43.3570170130211
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","GenM-1",0.544962514510329,0.0308981878462939
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","GenM-1",0,0.320593386159349
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","GenM-1",0,0.34460807128451
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-1",0,12.5865365467131
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","GenM-1",0.503391694810439,0.216282386811771
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","GenM-1",0.5141472704295,0.00588471418292147
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-1",0,7.70604683961222
+"Full Baseline Covariates","Cash Only","fam_asb_lt","GenM-2",0.514150890969581,0.18119012317432
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","GenM-2",0,1.33489472146988
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","GenM-2",0,0.2789953523657
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","GenM-2",0,47.4130168963574
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","GenM-2",0.520133733464704,0.0285860558843727
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-2",0.529803059155891,0.0101889588018651
+"Full Baseline Covariates","Cash Only","stealnb_ltav","GenM-2",0,1.56826629778875
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","GenM-2",0.505925966679139,0.0325068763986709
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","GenM-2",0,1.16185694524118
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","GenM-2",0.514044810498266,0.0481261262441315
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","GenM-2",0,0.788715119722385
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-2",0,0.562294887315139
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","GenM-2",0,0.0820198645021923
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","GenM-2",0,0.498563041476713
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-2",0,4.23492766458627
+"Full Baseline Covariates","Cash Only","arrested_ltav","GenM-2",0.524958963191382,0.025459670222811
+"Full Baseline Covariates","Therapy Only","arrested_ltav","GenM-2",0.0528176837239603,0.0499824171162327
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","GenM-2",0.537107949714785,0.0237989961700529
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","GenM-2",0.504880413702215,0.0483861086826093
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","GenM-2",0,21.886065791669
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-2",0,0.219975076293585
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","GenM-2",0,0.525416207029208
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","GenM-2",0,0.27671025420139
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-2",0.519742310543791,0.00787429951296409
+"Full Baseline Covariates","Cash Only","fam_asb_lt","GenM-9",0.514501334437513,0.0239403609044472
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","GenM-9",0.515645832597503,0.0115015438053624
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","GenM-9",0,0.530048756627801
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","GenM-9",0.525639155764353,0.0322638978994724
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","GenM-9",0.527678815634167,0.0217355627152341
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-9",0.539497387748602,0.0198555697400645
+"Full Baseline Covariates","Cash Only","stealnb_ltav","GenM-9",0.507489845492,0.548347268443554
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","GenM-9",0,0.98998926955685
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","GenM-9",0.511982785305562,0.476215872438792
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","GenM-9",0.513316414534398,0.0168655247296495
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","GenM-9",0.513088581047901,0.0843041110038477
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-9",0.522297232941188,0.0223439041600714
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","GenM-9",0,0.0970003557503885
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","GenM-9",0.527525599599076,0.0127008759746323
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-9",0,0.910872118644598
+"Full Baseline Covariates","Cash Only","arrested_ltav","GenM-9",0.529863464209926,0.00217767118400274
+"Full Baseline Covariates","Therapy Only","arrested_ltav","GenM-9",0.531074014104959,0.0189433442141498
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","GenM-9",0,36.9984026142732
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","GenM-9",0,35.7383679149493
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","GenM-9",0,35.8271258044793
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-9",0,6.62679727304822
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","GenM-9",0.51263952439665,0.0389091063112385
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","GenM-9",0.514791619153044,0.0610389610593972
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-9",0.520004804104527,0.117950875886096
+"Subset of Covariates","Cash Only","fam_asb_lt","MV Histogram",0.95687483847359,0.0122456666756003
+"Subset of Covariates","Therapy Only","fam_asb_lt","MV Histogram",0.933451813349423,0.0232808622281914
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","MV Histogram",0.803919622325814,0.0654256808736299
+"Subset of Covariates","Cash Only","drugssellever_ltav","MV Histogram",0.533994893275632,0.0549095491636908
+"Subset of Covariates","Therapy Only","drugssellever_ltav","MV Histogram",0.924325537737879,0.00933646615925046
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","MV Histogram",0.46524096437863,0.0599078257956897
+"Subset of Covariates","Cash Only","stealnb_ltav","MV Histogram",0.779575561193134,0.320276321034468
+"Subset of Covariates","Therapy Only","stealnb_ltav","MV Histogram",0.764210687450555,0.355324399697933
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","MV Histogram",0.952195471486798,0.0689975713846718
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","MV Histogram",0.671519610676248,0.115786643524473
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","MV Histogram",0.927299034691275,0.0247861878582335
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","MV Histogram",0.6418228590496,0.111982729193184
+"Subset of Covariates","Cash Only","carryweapon_ltav","MV Histogram",0.783214724990144,0.0275737724178132
+"Subset of Covariates","Therapy Only","carryweapon_ltav","MV Histogram",0.771165567487866,0.0275804284119613
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","MV Histogram",0.794833302841397,0.0278770426996033
+"Subset of Covariates","Cash Only","arrested_ltav","MV Histogram",0.986908744691795,6.53884803169941e-05
+"Subset of Covariates","Therapy Only","arrested_ltav","MV Histogram",0.979249778859029,0.00153764995028307
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","MV Histogram",0.836479528662847,0.0147520657714496
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","MV Histogram",0.926894542786949,0.029211294447109
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","MV Histogram",0.66868871057508,0.137185662064127
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","MV Histogram",0.794690463181629,0.0853378915723223
+"Subset of Covariates","Cash Only","domabuse_z_ltav","MV Histogram",0.804663222920803,0.0807195090524083
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","MV Histogram",0.93931554020188,0.0232976261035858
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","MV Histogram",0.917788688358744,0.0322741477718824
+"Subset of Covariates","Cash Only","fam_asb_lt","Hybrid",0.771379299632234,0.0817578384345716
+"Subset of Covariates","Therapy Only","fam_asb_lt","Hybrid",0.619376935966541,0.128652239823137
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","Hybrid",0.516806183250416,0.188209964292789
+"Subset of Covariates","Cash Only","drugssellever_ltav","Hybrid",0.658443627704719,0.0375076885982154
+"Subset of Covariates","Therapy Only","drugssellever_ltav","Hybrid",0.951066208773928,0.00388326616288192
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","Hybrid",0.796964742107659,0.0275397110490152
+"Subset of Covariates","Cash Only","stealnb_ltav","Hybrid",0.887940437281766,0.159773319952771
+"Subset of Covariates","Therapy Only","stealnb_ltav","Hybrid",0.942287112280838,0.000295297813576942
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","Hybrid",0.853485258835395,0.0583787499592482
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","Hybrid",0.713108175830673,0.0990372148815288
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","Hybrid",0.881980893279313,0.0403311618207894
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","Hybrid",0.734808557655002,0.0973940312479953
+"Subset of Covariates","Cash Only","carryweapon_ltav","Hybrid",0.776876624245494,0.0280818437226734
+"Subset of Covariates","Therapy Only","carryweapon_ltav","Hybrid",0.681997907642487,0.0366150218276964
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","Hybrid",0.814540285156632,0.0272340337904457
+"Subset of Covariates","Cash Only","arrested_ltav","Hybrid",0.788955889952783,0.0198858918462197
+"Subset of Covariates","Therapy Only","arrested_ltav","Hybrid",0.912572216265817,0.00247422101674661
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","Hybrid",0.86242606162039,0.0157347376331377
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","Hybrid",0.724604790050695,0.106837170572152
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","Hybrid",0.895118356278472,0.043910961922289
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","Hybrid",0.914546193773476,0.0145240256881188
+"Subset of Covariates","Cash Only","domabuse_z_ltav","Hybrid",0.907368784590346,0.0353228157596281
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","Hybrid",0.951416326611525,0.0168123195080748
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","Hybrid",0.862912178648817,0.0653989968944062
+"Subset of Covariates","Cash Only","fam_asb_lt","GenM-1",0,2.58636486178466
+"Subset of Covariates","Therapy Only","fam_asb_lt","GenM-1",0,1.03724594835379
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-1",0.51845657760029,0.0500131138181514
+"Subset of Covariates","Cash Only","drugssellever_ltav","GenM-1",0.526765587354006,0.0245490391245601
+"Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-1",0.526923768957591,0.0113000967720788
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-1",0,0.884611539543152
+"Subset of Covariates","Cash Only","stealnb_ltav","GenM-1",0.506728631718656,0.127111915882029
+"Subset of Covariates","Therapy Only","stealnb_ltav","GenM-1",0.262150711418358,0.753827668484918
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-1",0,12.2112883724373
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-1",0.529010748279009,0.17092718369542
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-1",0.532553676467388,0.13376162320468
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-1",0,7.05708403897411
+"Subset of Covariates","Cash Only","carryweapon_ltav","GenM-1",0.526983180126026,0.00152861564369531
+"Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-1",0.532085861460562,0.00649192199165246
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-1",0,108.446765541967
+"Subset of Covariates","Cash Only","arrested_ltav","GenM-1",0,0.130546407036626
+"Subset of Covariates","Therapy Only","arrested_ltav","GenM-1",0,46.0277614311893
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-1",0,0.820778477627852
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-1",0.574831292435665,0.94714960054352
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-1",0.579703980944894,0.0323415198027584
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-1",0,8.12318324932351
+"Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-1",0,5.07124408727207
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-1",0,0.362005634161138
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-1",0.52044417489585,0.102828563314316
+"Subset of Covariates","Cash Only","fam_asb_lt","GenM-2",0.5188997710372,0.112066704017404
+"Subset of Covariates","Therapy Only","fam_asb_lt","GenM-2",0.520368453077126,6.57206760755896e-05
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-2",0,7.72638895818169
+"Subset of Covariates","Cash Only","drugssellever_ltav","GenM-2",0.522399258243974,0.0317883413127832
+"Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-2",0.523252509974346,0.0143367104685661
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-2",0,1.19534770538824
+"Subset of Covariates","Cash Only","stealnb_ltav","GenM-2",0,5.24485037679688
+"Subset of Covariates","Therapy Only","stealnb_ltav","GenM-2",0,1.67378020849934
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-2",0.506155707257115,0.498037398057636
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-2",0,0.260655553319572
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-2",0.509747845170128,0.121749890773799
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-2",0.516202534182852,0.140774135750031
+"Subset of Covariates","Cash Only","carryweapon_ltav","GenM-2",0,41.7077785941822
+"Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-2",0.522620482219559,1.1510681734959
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-2",0.516689633968636,1.37561704382848
+"Subset of Covariates","Cash Only","arrested_ltav","GenM-2",0.536190902104009,0.0341702127601414
+"Subset of Covariates","Therapy Only","arrested_ltav","GenM-2",0,45.9690024923436
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-2",0,0.584372571566886
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-2",0,0.722183566628684
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-2",0,0.220282890840192
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-2",0,104.93718062012
+"Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-2",0,3.4179253988955
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-2",0.570403455159523,0.878492036432287
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-2",0,2.29018346070991
+"Subset of Covariates","Cash Only","fam_asb_lt","GenM-9",0.514464084758008,0.146310559609712
+"Subset of Covariates","Therapy Only","fam_asb_lt","GenM-9",0.515565217547487,0.0446660187271045
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-9",0,0.252210620458771
+"Subset of Covariates","Cash Only","drugssellever_ltav","GenM-9",0.526226947666896,0.0212517656817169
+"Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-9",0,46.4039359047707
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-9",0,0.0607507849085497
+"Subset of Covariates","Cash Only","stealnb_ltav","GenM-9",0.508067103811275,0.0406252126365391
+"Subset of Covariates","Therapy Only","stealnb_ltav","GenM-9",0.507561370517191,0.195404710494853
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-9",0,3.87246916145913
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-9",0.572026592126643,0.131428261952919
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-9",0.570056898259278,0.277326770523085
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-9",0.541320536399928,0.810552044070831
+"Subset of Covariates","Cash Only","carryweapon_ltav","GenM-9",0.523330204841406,0.0127477036928241
+"Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-9",0.526659840511723,0.0198793930653183
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-9",0.535121728779844,0.00259535307650731
+"Subset of Covariates","Cash Only","arrested_ltav","GenM-9",0,46.5009899268069
+"Subset of Covariates","Therapy Only","arrested_ltav","GenM-9",0.528899019047937,0.00386637024549267
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-9",0,0.0739186931961421
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-9",0.582274025977597,0.186263154626753
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-9",0.579771850848502,0.558172855806144
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-9",0.558259817727426,0.648621919927222
+"Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-9",0.513735209446718,0.01303111179427
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-9",0,35.8498839260365
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-9",0.521111974126229,0.0138706519152899
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","MV Histogram",0.888374309032209,0.0423682194306408
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","MV Histogram",0.88699001561747,0.0395174861271338
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","MV Histogram",0.770101157141244,0.0773847148106743
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","MV Histogram",0.615039794119371,0.0457851710560914
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","MV Histogram",0.885037910160615,0.0138657749711622
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","MV Histogram",0.454814601491574,0.0611631433504188
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","MV Histogram",0.713204193936123,0.418411098302529
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","MV Histogram",0.707192528403199,0.436172220405267
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","MV Histogram",0.961092279777099,0.0369670079378508
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","MV Histogram",0.670955967256153,0.115954433238421
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","MV Histogram",0.946288537318389,0.0185044621800476
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","MV Histogram",0.630772862503751,0.115934739106365
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","MV Histogram",0.661881299460636,0.0435302326178708
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","MV Histogram",0.694788543026914,0.0370036231573825
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","MV Histogram",0.790330770470242,0.0286432966035501
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","MV Histogram",0.933140358861979,0.00667370286067783
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","MV Histogram",0.914178700764433,0.00802599426014111
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","MV Histogram",0.871199092762762,0.0116093594504829
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","MV Histogram",0.929766968815134,0.0285488402533502
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","MV Histogram",0.636687721868499,0.149409109433445
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","MV Histogram",0.819645479533151,0.0752901688473582
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","MV Histogram",0.811197221016998,0.0782362166884894
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","MV Histogram",0.9864564044143,0.00513881530966476
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","MV Histogram",0.932498499788875,0.0267590718569274
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","Hybrid",0.64064093711747,0.130609670486815
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","Hybrid",0.636082687504599,0.124914017205472
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","Hybrid",0.512143659406531,0.199152106064615
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","Hybrid",0.907539761009612,0.000135095172430127
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","Hybrid",0.905686117604393,0.00894540789710236
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","Hybrid",0.853252010137819,0.0194045880328135
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","Hybrid",0.802192755385672,0.279159871066433
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","Hybrid",0.831752161473033,0.244099069264541
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","Hybrid",0.735790309767708,0.448495762184139
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","Hybrid",0.686488915223395,0.108113265159116
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","Hybrid",0.873475410018468,0.0431946526709176
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","Hybrid",0.701572826028452,0.107168350833318
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","Hybrid",0.930635262523389,0.00484723724240957
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","Hybrid",0.778443416042723,0.0267102827837605
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","Hybrid",0.892597185821466,0.00372989686942457
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","Hybrid",0.943822336257362,0.00508677503053709
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","Hybrid",0.886171701670699,0.0106422486546954
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","Hybrid",0.863409129021744,0.00069168723202059
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","Hybrid",0.512978140184313,0.19528327140998
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","Hybrid",0.771324305842359,0.0951055268922833
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","Hybrid",0.315651662203664,0.336264101508247
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","Hybrid",0.90743198370099,0.0258975675581404
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","Hybrid",0.940649325149898,0.0221940380399215
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","Hybrid",0.785117292606399,0.103345396027813
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","GenM-1",0.514671224597562,0.164520907239366
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","GenM-1",0.516032305272751,0.0563724114001678
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-1",0,3.22825390973217
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","GenM-1",0,0.470831243580057
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-1",0.426187343204233,0.054471971923838
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-1",0.108333005284289,0.0547546292752761
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","GenM-1",0,6.39295660161378
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","GenM-1",0.507825765651683,0.116238274784228
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-1",0.512076821708828,0.285224487675318
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-1",0,0.293449733874178
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-1",0.512123606303113,0.0130782699269513
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-1",0,0.396437733546656
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","GenM-1",0.527912615907588,0.0100222919954024
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-1",0.523569477130674,0.129526194140424
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-1",0.517869408510533,0.385818748840779
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","GenM-1",0.525379867246127,0.0253294689026584
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","GenM-1",0.526584057141343,0.0228071967901002
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-1",0.540803567420959,0.0404218372416938
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-1",0,34.4996760564606
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-1",0.581890570764538,0.225987977814913
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-1",0,2.47477145387837
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-1",0.513428509221337,0.0968769020123565
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-1",0,0.334687046870161
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-1",0,35.0432592351337
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","GenM-2",0,20.1805180572991
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","GenM-2",0.515774961520432,0.0718806405687315
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-2",0,0.643183956788425
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","GenM-2",0.528994541611559,0.0125065218661845
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-2",0,0.540041267934138
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-2",0.544668424671088,0.00592984583541332
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","GenM-2",0.507471781555814,0.275133911006978
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","GenM-2",0,1.68795658365025
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-2",0,1.13401912737994
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-2",0.515297067370837,0.0391240645254035
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-2",0,0.215189285394117
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-2",0,1.00212155521369
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","GenM-2",0,46.3779145640868
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-2",0.525949902444508,0.0373177733599429
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-2",0.534811264301997,0.00125306253192052
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","GenM-2",0.518930402354445,0.550369997342511
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","GenM-2",0.517896681526071,0.0902047176769133
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-2",0,23.5352175736141
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-2",0.578264499483642,0.239374759484478
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-2",0.579258966534087,0.210814778598588
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-2",0,32.5567300180913
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-2",0.580587853350286,0.265321432852156
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-2",0,36.0629192222798
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-2",0.551326941596713,0.00682600633357483
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","GenM-9",0.513310730320671,0.00131804099879822
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","GenM-9",0,35.6004055638222
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-9",0,0.222143576978268
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","GenM-9",0.525502259238105,0.0278081117045024
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-9",0,46.4266227639188
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-9",0,0.141896894523403
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","GenM-9",0.507588741289077,0.427458242432575
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","GenM-9",0.507308235529308,0.443770013621262
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-9",0,0.746129468457769
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-9",0,0.205399470969324
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-9",0.514360209055464,0.0809592303364416
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-9",0,7.38358804796512
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","GenM-9",0,0.139315648030088
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-9",0,0.257436361351958
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-9",0.53689972607499,0.0324561930554542
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","GenM-9",0.528971510532314,0.00422481559339005
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","GenM-9",0.529562213219365,0.00217350461951208
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-9",0.546005268209658,0.0182289565916897
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-9",0,35.4824986205119
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-9",0.585033494196436,0.730532465639884
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-9",0.55805566689912,0.218724864057021
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-9",0.513162577239458,0.202160942399488
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-9",0,36.133428092579
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-9",0.520344088182437,0.0494216336052742

@@ -1,0 +1,38 @@
+\begin{table}
+\centering
+\small
+
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.17\textwidth}|>{\raggedleft\arraybackslash}p{0.061\textwidth}>{\raggedleft\arraybackslash}p{0.055\textwidth}>{\raggedleft\arraybackslash}p{0.055\textwidth}>{\raggedleft\arraybackslash}p{0.055\textwidth}|>{\raggedleft\arraybackslash}p{0.061\textwidth}>{\raggedleft\arraybackslash}p{0.055\textwidth}>{\raggedleft\arraybackslash}p{0.055\textwidth}>{\raggedleft\arraybackslash}p{0.055\textwidth}|>{\raggedleft\arraybackslash}p{0.061\textwidth}>{\raggedleft\arraybackslash}p{0.055\textwidth}>{\raggedleft\arraybackslash}p{0.055\textwidth}>{\raggedleft\arraybackslash}p{0.055\textwidth}}
+\toprule
+\multicolumn{1}{c}{ } & \multicolumn{4}{c}{Therapy Only} & \multicolumn{4}{c}{Cash Only} & \multicolumn{4}{c}{Both} \\
+\cmidrule(l{3pt}r{3pt}){2-5} \cmidrule(l{3pt}r{3pt}){6-9} \cmidrule(l{3pt}r{3pt}){10-13}
+Method & ITT & Std. Error & CI overlap & Abs. Diff. & ITT & Std. Error & CI overlap & Abs. Diff. & ITT & Std. Error & CI overlap & Abs. Diff.\\
+\midrule
+\addlinespace[0.3em]
+\multicolumn{13}{l}{\textbf{Reduced Subset}}\\
+\hspace{1em}Confidential & 0.06 & 0.39 & 1.00 & NA & 0.28 & 0.38 & 1.00 & NA & -0.84 & 0.34 & 1.00 & NA\\
+\hspace{1em}MV Histogram & 0.50 & 0.37 & 0.71 & 0.44 & 0.70 & 0.36 & 0.71 & 0.42 & -0.80 & 0.37 & 0.96 & 0.04\\
+\hspace{1em}Hybrid & 0.31 & 0.33 & 0.83 & 0.24 & 0.56 & 0.32 & 0.80 & 0.28 & -1.29 & 0.47 & 0.74 & 0.45\\
+\hspace{1em}\dpmb{1} & 0.18 & 0.01 & 0.51 & 0.12 & -6.11 & 0.01 & 0.00 & 6.39 & -1.12 & 0.01 & 0.51 & 0.29\\
+\hspace{1em}\dpmb{2} & 1.75 & 0.01 & 0.00 & 1.69 & 0.55 & 0.01 & 0.51 & 0.28 & -1.97 & 0.01 & 0.00 & 1.13\\
+\hspace{1em}\dpmb{9} & -0.38 & 0.01 & 0.51 & 0.44 & -0.15 & 0.01 & 0.51 & 0.43 & -0.09 & 0.01 & 0.00 & 0.75\\
+\addlinespace[0.3em]
+\multicolumn{13}{l}{\textbf{Subset}}\\
+\hspace{1em}Confidential & 0.03 & 0.38 & 1.00 & NA & 0.29 & 0.37 & 1.00 & NA & -0.87 & 0.34 & 1.00 & NA\\
+\hspace{1em}MV Histogram & 0.39 & 0.38 & 0.76 & 0.36 & 0.61 & 0.37 & 0.78 & 0.32 & -0.80 & 0.37 & 0.95 & 0.07\\
+\hspace{1em}Hybrid & 0.03 & 0.34 & 0.94 & 0.00 & 0.45 & 0.32 & 0.89 & 0.16 & -0.92 & 0.48 & 0.85 & 0.06\\
+\hspace{1em}\dpmb{1} & 0.79 & 0.00 & 0.26 & 0.75 & 0.17 & 0.01 & 0.51 & 0.13 & 11.34 & 0.01 & 0.00 & 12.21\\
+\hspace{1em}\dpmb{2} & 1.71 & 0.00 & 0.00 & 1.67 & -4.95 & 0.00 & 0.00 & 5.24 & -0.37 & 0.00 & 0.51 & 0.50\\
+\hspace{1em}\dpmb{9} & -0.16 & 0.01 & 0.51 & 0.20 & 0.25 & 0.01 & 0.51 & 0.04 & -4.74 & 0.01 & 0.00 & 3.87\\
+\addlinespace[0.3em]
+\multicolumn{13}{l}{\textbf{Full Baseline}}\\
+\hspace{1em}Confidential & 0.07 & 0.40 & 1.00 & NA & 0.35 & 0.39 & 1.00 & NA & -0.73 & 0.36 & 1.00 & NA\\
+\hspace{1em}MV Histogram & 0.16 & 0.36 & 0.94 & 0.09 & 0.24 & 0.39 & 0.92 & 0.12 & -0.65 & 0.36 & 0.94 & 0.08\\
+Hybrid & -0.40 & 0.32 & 0.67 & 0.47 & 0.09 & 0.33 & 0.82 & 0.26 & -0.40 & 0.46 & 0.81 & 0.33\\
+\dpmb{1} & -2.17 & 0.01 & 0.00 & 2.24 & 1.17 & 0.01 & 0.00 & 0.82 & 16.77 & 0.01 & 0.00 & 17.50\\
+\dpmb{2} & 0.11 & 0.00 & 0.51 & 0.03 & -1.22 & 0.00 & 0.00 & 1.57 & -1.89 & 0.01 & 0.00 & 1.16\\
+\dpmb{9} & -0.92 & 0.01 & 0.00 & 0.99 & 0.90 & 0.01 & 0.51 & 0.55 & -1.20 & 0.01 & 0.51 & 0.48\\
+\bottomrule
+\end{tabular}
+\caption{Utility measure for synthetic datasets from the various methods across the three covariate sets for the stealnb_ltav response variable.} \label{tab:apdx-itt-stealnb_ltav}
+\end{table}
