@@ -139,6 +139,13 @@ liberia.sub=labelled::remove_labels(liberia.sub)
 #liberia.sub=liberia.sub[!(round(liberia.sub$mpartners_b,3)==0.1),] #remove odd entry
 
 
+#continuous variables with few distinct values are treated as categories in the histogram
+# (same rule as in the commented-out investigation above)
+cov.tab.vals=sapply(cont.vars.all,
+                    function(rvar)length(table(liberia.sub[,rvar],useNA="ifany")))
+cont.as.cat=names(cov.tab.vals)[cov.tab.vals<80]
+cont.as.cont=names(cov.tab.vals)[cov.tab.vals>=80]
+
 clean.data.time=(proc.time()-main.start)[[3]]
 attr(liberia.sub,"column.classifications")=
   list("cat.vars"=cat.vars,

@@ -154,7 +154,7 @@ main_simulation_modelcompare<-function(combos.NCov,nobs,nsims,
                                                                             sim=paste0("Sim",idx),
                                                                             include.full.model.based=TRUE,
                                                                             true.coef.vals=c(treat.effect),
-                                                                            se.func=stderr.func))#,
+                                                                            se.func=stderr.func),mc.cores=num.cores)#,
                                                                             #se.normal=se.normal,continuous.limits=continuous.limits,standardize.col=std.vars.all))
 
   if(dpmodel.higher.budget==TRUE){
@@ -182,7 +182,7 @@ main_simulation_modelcompare<-function(combos.NCov,nobs,nsims,
                                                                                        include.full.model.based=TRUE,
                                                                                        only.full.model.based=TRUE,
                                                                                        true.coef.vals=c(treat.effect),
-                                                                                       se.func=stderr.func))#,
+                                                                                       se.func=stderr.func),mc.cores=num.cores)#,
                                                                                        #se.normal=se.normal,continuous.limits=continuous.limits,standardize.col=std.vars.all))
 
   }

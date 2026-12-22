@@ -1,10 +1,7 @@
 #!/bin/bash
-#
-# Bash script to run all the paper analyses
-# Alternatively:
-# - open the "dp-for-rct.Rproj" in Rstudio, and "knit" the README.Rmd
+# Simulations: Tables 1-4 and Figures 3-6
+set -e
+cd "$(dirname "$0")/program"
 
-cd program
-
-R CMD BATCH simulations.R
-R CMD BATCH simulations_tables_and_figures.R
+R CMD BATCH --no-save simulations.R
+R CMD BATCH --no-save simulation_table_and_figures.R

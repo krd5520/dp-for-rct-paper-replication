@@ -1,0 +1,13 @@
+name: Build the replication image
+description: Build the image from the Dockerfile, with layers cached between runs
+runs:
+  using: composite
+  steps:
+    - uses: docker/setup-buildx-action@v3
+    - uses: docker/build-push-action@v6
+      with:
+        context: .
+        load: true
+        tags: dp-rct-replication:ci
+        cache-from: type=gha,scope=dp-rct-image
+        cache-to: type=gha,scope=dp-rct-image,mode=max
