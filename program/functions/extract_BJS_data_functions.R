@@ -6,8 +6,16 @@ extract_styl_final<-function(zip_path,
                              output_subset_data_filename="LiberiaRound5.Rda",
                              quietly=F){
   main.start=proc.time()
+  final_path<-file.path(output_dir,"STYL_Final.dta")
+
+  #if STYL_Final.dta is already present, use it, and keep it
+  if(file.exists(final_path)){
+    return(which_variables(final_path,file.path(output_dir,output_subset_data_filename),quietly=quietly))
+  }
+
+  #otherwise, extract it from the zip file
   if(!file.exists(zip_path)){ #check zip file exists
-    stop('Zip file not found')
+    stop(paste0("Neither ",final_path," nor ",zip_path," found"))
   }
 
   dir.create(output_dir,showWarnings = F,recursive=T) #create output directory
@@ -20,8 +28,6 @@ extract_styl_final<-function(zip_path,
   }
 
   unzip(zip_path, files=styl[1],exdir=output_dir)
-
-  final_path<-file.path(output_dir,"STYL_Final.dta")
 
   extracted_path<-file.path(output_dir,styl[1])
 
