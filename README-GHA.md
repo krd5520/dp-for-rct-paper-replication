@@ -30,11 +30,11 @@ Both workflows build the image from the same `Dockerfile` as in `README.md`, and
 | Workflow | Steps | Check |
 |---|---|---|
 | Simulations | `run_simulations.sh`, with `SIM_CORES=4` | Every regenerated row of `output/sim1_privbudget.csv` and `output/sim2_models.csv` must match the committed version. A mismatch fails the job. |
-| BJS comparison | `liberia_preprocess_run.sh`; `program/mvhist_feasibility.R` with `FEAS_REPS=100`; `program/liberia_compare_methods_covariate_sets.R`; `program/liberia_tables.R` | `output/liberia_utility.csv` is compared with the committed version; differences are reported, not an error. |
+| BJS comparison | `liberia_preprocess_run.sh`; `program/mvhist_feasibility.R` with `FEAS_REPS=100`; `program/liberia_compare_methods_covariate_sets.R`; `program/liberia_tables.R`; `code/000pre_format_data.R` | `output/liberia_utility.csv` is compared with the committed version; differences are reported, not an error. |
 
 - **The feasibility check is a functionality test.** With 100 repetitions it tests that `mvhist_feasibility.R` runs, but 100 repetitions are too few for its results. Its output stays in the artifact (see below).
-- **`code/` is not run.** The figures it draws use the outputs of both workflows.
-- **How the comparison works.** `tests/compare_outputs.R` compares on the columns that the current code writes. Committed files written by older versions are handled: committed rows without an estimate (`treff` is NA) are left out and counted, and other committed NA values match any value. The job summary shows the result for each file.
+- **The figures in `code/` are not drawn.** They use the outputs of both workflows. Only `code/000pre_format_data.R` runs, to write `output/liberia_utility.csv`.
+- **How the comparison works.** `tests/compare_outputs.R` compares on the columns that the current code writes. Committed files written by older versions are handled: committed rows without an estimate (`treff` is NA) are left out and counted, and other committed NA values match any value. The committed files are moved aside before the run, so a file that the run does not write shows as "not produced"; that is an error in both workflows. The job summary shows the result for each file.
 
 ## When they run, and where the results go
 
@@ -77,4 +77,15 @@ docker run --rm -v "$PWD":/project -v /tmp/baseline:/baseline -w /project dp-rct
 
 ## Runtimes
 
-On computer 2 of `README.md`, the simulations took 21 minutes with 8 at a time, and the BJS comparison 64 minutes. [TO COMPLETE: runtimes on the GitHub runner, from the first runs.]
+First runs on a standard GitHub-hosted runner, on 2026-12-22:
+
+| Step | Runtime |
+|---|---|
+| Build the image (layers from the cache) | 2 minutes |
+| Simulations (`SIM_CORES=4`) | 32 minutes |
+| BJS: data preparation, Table 2b, variable tables | under 1 minute |
+| BJS: `mvhist_feasibility.R`, 100 repetitions | 3 minutes |
+| BJS: comparison of the mechanisms and tables | 59 minutes |
+| Total, per workflow | simulations 34 minutes, BJS 64 minutes |
+
+Without cached layers, the first build of the image takes longer. On computer 2 of `README.md`, the simulations took 21 minutes with 8 at a time, and the BJS comparison 64 minutes.
