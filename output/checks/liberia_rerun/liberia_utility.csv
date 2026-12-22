@@ -1,0 +1,361 @@
+"covset","treatment","response","method","ci_overlap","absdiff"
+"Full Baseline Covariates","Cash Only","fam_asb_lt","MV Histogram",0.733447102264387,0.0964013182435677
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","MV Histogram",0.869876299629053,0.0462912146125117
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","MV Histogram",0.990656365917996,0.00322687085414558
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","MV Histogram",0.515689276107136,0.0592037177997136
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","MV Histogram",0.838164187017286,0.0210167175712718
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","MV Histogram",0.566939221635396,0.0505632783356079
+"Full Baseline Covariates","Cash Only","stealnb_ltav","MV Histogram",0.923483395955054,0.116208064095237
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","MV Histogram",0.94101641880751,0.0903904928127781
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","MV Histogram",0.944603525852577,0.0785319785675439
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","MV Histogram",0.90312803818674,0.00508805672830599
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","MV Histogram",0.832963412814693,0.0694879032756525
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","MV Histogram",0.701109358140225,0.111264355066056
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","MV Histogram",0.765999883011574,0.0298570495409899
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","MV Histogram",0.7008604729262,0.0384670062479403
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","MV Histogram",0.948381707695317,0.000966086736920016
+"Full Baseline Covariates","Cash Only","arrested_ltav","MV Histogram",0.839464303435903,0.0156542863205581
+"Full Baseline Covariates","Therapy Only","arrested_ltav","MV Histogram",0.972264043431185,0.00264413003459736
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","MV Histogram",0.693820598898892,0.02769436159667
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","MV Histogram",0.860889293318563,0.0560165981608978
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","MV Histogram",0.568446723854247,0.17862490690837
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","MV Histogram",0.426831649845026,0.240459596537952
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","MV Histogram",0.827029118256087,0.0735891443906387
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","MV Histogram",0.99156623201892,0.00330717814971537
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","MV Histogram",0.979983088323762,0.00828126219127419
+"Full Baseline Covariates","Cash Only","fam_asb_lt","Hybrid",0.895800681368655,0.0142257433819309
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","Hybrid",0.903624244187438,0.0349749894466804
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","Hybrid",0.851037878900714,0.0621308009347198
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","Hybrid",0.885687758541503,0.000765368893224191
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","Hybrid",0.929960439739761,0.0031226726948396
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","Hybrid",0.793784182349893,0.0262714397359457
+"Full Baseline Covariates","Cash Only","stealnb_ltav","Hybrid",0.822160916154879,0.25782486423101
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","Hybrid",0.671183498585643,0.471586906774799
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","Hybrid",0.806163011659474,0.328923481816275
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","Hybrid",0.659330055154079,0.109542933902324
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","Hybrid",0.874753440335301,0.00431230400645148
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","Hybrid",0.900778855846445,3.20694747798222e-05
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","Hybrid",0.901416811153205,0.00219793639576745
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","Hybrid",0.894602738286833,0.0125406584967554
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","Hybrid",0.797171285621251,0.0298857189094217
+"Full Baseline Covariates","Cash Only","arrested_ltav","Hybrid",0.606895415815262,0.0360826713177285
+"Full Baseline Covariates","Therapy Only","arrested_ltav","Hybrid",0.616988421099537,0.0344645292917892
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","Hybrid",0.594002157896618,0.0434582437044456
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","Hybrid",0.941250618444194,0.0159726915507125
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","Hybrid",0.71330767629275,0.114549577074361
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","Hybrid",0.551487927843795,0.218026908559318
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","Hybrid",0.898830013029326,0.0382055393036083
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","Hybrid",0.922777388914773,0.0245584255297225
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","Hybrid",0.901382112240652,0.047125758237129
+"Full Baseline Covariates","Cash Only","fam_asb_lt","GenM-1",0.515731127484129,0.00122361146598851
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","GenM-1",0,38.7470476625705
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","GenM-1",0,0.185985427190605
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","GenM-1",0.522146176604987,0.230885884904828
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","GenM-1",0.520876955746537,0.540963474581671
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-1",0.514608988728064,1.27221964076279
+"Full Baseline Covariates","Cash Only","stealnb_ltav","GenM-1",0,0.822739485515191
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","GenM-1",0,2.23863111695825
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","GenM-1",0,17.5020430978266
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","GenM-1",0.517223852069802,0.0818046531412696
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","GenM-1",0,0.200082111474086
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-1",0.529100758238659,0.0585862661967681
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","GenM-1",0,0.214154860628424
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","GenM-1",0,0.127057961132032
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-1",0,5.17848672125896
+"Full Baseline Covariates","Cash Only","arrested_ltav","GenM-1",0,31.8375963253711
+"Full Baseline Covariates","Therapy Only","arrested_ltav","GenM-1",0,43.3570170130211
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","GenM-1",0.544962514510329,0.0308981878462939
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","GenM-1",0,0.320593386159349
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","GenM-1",0,0.34460807128451
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-1",0,12.5865365467131
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","GenM-1",0.503391694810439,0.216282386811771
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","GenM-1",0.5141472704295,0.00588471418292147
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-1",0,7.70604683961222
+"Full Baseline Covariates","Cash Only","fam_asb_lt","GenM-2",0.514150890969581,0.18119012317432
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","GenM-2",0,1.33489472146988
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","GenM-2",0,0.2789953523657
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","GenM-2",0,47.4130168963574
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","GenM-2",0.520133733464704,0.0285860558843727
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-2",0.529803059155891,0.0101889588018651
+"Full Baseline Covariates","Cash Only","stealnb_ltav","GenM-2",0,1.56826629778875
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","GenM-2",0.505925966679139,0.0325068763986709
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","GenM-2",0,1.16185694524118
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","GenM-2",0.514044810498266,0.0481261262441315
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","GenM-2",0,0.788715119722385
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-2",0,0.562294887315139
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","GenM-2",0,0.0820198645021923
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","GenM-2",0,0.498563041476713
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-2",0,4.23492766458627
+"Full Baseline Covariates","Cash Only","arrested_ltav","GenM-2",0.524958963191382,0.025459670222811
+"Full Baseline Covariates","Therapy Only","arrested_ltav","GenM-2",0.0528176837239603,0.0499824171162327
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","GenM-2",0.537107949714785,0.0237989961700529
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","GenM-2",0.504880413702215,0.0483861086826093
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","GenM-2",0,21.886065791669
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-2",0,0.219975076293585
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","GenM-2",0,0.525416207029208
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","GenM-2",0,0.27671025420139
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-2",0.519742310543791,0.00787429951296409
+"Full Baseline Covariates","Cash Only","fam_asb_lt","GenM-9",0.514501334437513,0.0239403609044472
+"Full Baseline Covariates","Therapy Only","fam_asb_lt","GenM-9",0.515645832597503,0.0115015438053624
+"Full Baseline Covariates","Both Therapy and Cash","fam_asb_lt","GenM-9",0,0.530048756627801
+"Full Baseline Covariates","Cash Only","drugssellever_ltav","GenM-9",0.525639155764353,0.0322638978994724
+"Full Baseline Covariates","Therapy Only","drugssellever_ltav","GenM-9",0.527678815634167,0.0217355627152341
+"Full Baseline Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-9",0.539497387748602,0.0198555697400645
+"Full Baseline Covariates","Cash Only","stealnb_ltav","GenM-9",0.507489845492,0.548347268443554
+"Full Baseline Covariates","Therapy Only","stealnb_ltav","GenM-9",0,0.98998926955685
+"Full Baseline Covariates","Both Therapy and Cash","stealnb_ltav","GenM-9",0.511982785305562,0.476215872438792
+"Full Baseline Covariates","Cash Only","disputes_all_z_ltav","GenM-9",0.513316414534398,0.0168655247296495
+"Full Baseline Covariates","Therapy Only","disputes_all_z_ltav","GenM-9",0.513088581047901,0.0843041110038477
+"Full Baseline Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-9",0.522297232941188,0.0223439041600714
+"Full Baseline Covariates","Cash Only","carryweapon_ltav","GenM-9",0,0.0970003557503885
+"Full Baseline Covariates","Therapy Only","carryweapon_ltav","GenM-9",0.527525599599076,0.0127008759746323
+"Full Baseline Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-9",0,0.910872118644598
+"Full Baseline Covariates","Cash Only","arrested_ltav","GenM-9",0.529863464209926,0.00217767118400274
+"Full Baseline Covariates","Therapy Only","arrested_ltav","GenM-9",0.531074014104959,0.0189433442141498
+"Full Baseline Covariates","Both Therapy and Cash","arrested_ltav","GenM-9",0,36.9984026142732
+"Full Baseline Covariates","Cash Only","asbhostilstd_ltav","GenM-9",0,35.7383679149493
+"Full Baseline Covariates","Therapy Only","asbhostilstd_ltav","GenM-9",0,35.8271258044793
+"Full Baseline Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-9",0,6.62679727304822
+"Full Baseline Covariates","Cash Only","domabuse_z_ltav","GenM-9",0.51263952439665,0.0389091063112385
+"Full Baseline Covariates","Therapy Only","domabuse_z_ltav","GenM-9",0.514791619153044,0.0610389610593972
+"Full Baseline Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-9",0.520004804104527,0.117950875886096
+"Subset of Covariates","Cash Only","fam_asb_lt","MV Histogram",0.95687483847359,0.0122456666756003
+"Subset of Covariates","Therapy Only","fam_asb_lt","MV Histogram",0.933451813349423,0.0232808622281914
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","MV Histogram",0.803919622325814,0.0654256808736299
+"Subset of Covariates","Cash Only","drugssellever_ltav","MV Histogram",0.533994893275632,0.0549095491636908
+"Subset of Covariates","Therapy Only","drugssellever_ltav","MV Histogram",0.924325537737879,0.00933646615925046
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","MV Histogram",0.46524096437863,0.0599078257956897
+"Subset of Covariates","Cash Only","stealnb_ltav","MV Histogram",0.779575561193134,0.320276321034468
+"Subset of Covariates","Therapy Only","stealnb_ltav","MV Histogram",0.764210687450555,0.355324399697933
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","MV Histogram",0.952195471486798,0.0689975713846718
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","MV Histogram",0.671519610676248,0.115786643524473
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","MV Histogram",0.927299034691275,0.0247861878582335
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","MV Histogram",0.6418228590496,0.111982729193184
+"Subset of Covariates","Cash Only","carryweapon_ltav","MV Histogram",0.783214724990144,0.0275737724178132
+"Subset of Covariates","Therapy Only","carryweapon_ltav","MV Histogram",0.771165567487866,0.0275804284119613
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","MV Histogram",0.794833302841397,0.0278770426996033
+"Subset of Covariates","Cash Only","arrested_ltav","MV Histogram",0.986908744691795,6.53884803169941e-05
+"Subset of Covariates","Therapy Only","arrested_ltav","MV Histogram",0.979249778859029,0.00153764995028307
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","MV Histogram",0.836479528662847,0.0147520657714496
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","MV Histogram",0.926894542786949,0.029211294447109
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","MV Histogram",0.66868871057508,0.137185662064127
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","MV Histogram",0.794690463181629,0.0853378915723223
+"Subset of Covariates","Cash Only","domabuse_z_ltav","MV Histogram",0.804663222920803,0.0807195090524083
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","MV Histogram",0.93931554020188,0.0232976261035858
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","MV Histogram",0.917788688358744,0.0322741477718824
+"Subset of Covariates","Cash Only","fam_asb_lt","Hybrid",0.771379299632234,0.0817578384345716
+"Subset of Covariates","Therapy Only","fam_asb_lt","Hybrid",0.619376935966541,0.128652239823137
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","Hybrid",0.516806183250416,0.188209964292789
+"Subset of Covariates","Cash Only","drugssellever_ltav","Hybrid",0.658443627704719,0.0375076885982154
+"Subset of Covariates","Therapy Only","drugssellever_ltav","Hybrid",0.951066208773928,0.00388326616288192
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","Hybrid",0.796964742107659,0.0275397110490152
+"Subset of Covariates","Cash Only","stealnb_ltav","Hybrid",0.887940437281766,0.159773319952771
+"Subset of Covariates","Therapy Only","stealnb_ltav","Hybrid",0.942287112280838,0.000295297813576942
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","Hybrid",0.853485258835395,0.0583787499592482
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","Hybrid",0.713108175830673,0.0990372148815288
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","Hybrid",0.881980893279313,0.0403311618207894
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","Hybrid",0.734808557655002,0.0973940312479953
+"Subset of Covariates","Cash Only","carryweapon_ltav","Hybrid",0.776876624245494,0.0280818437226734
+"Subset of Covariates","Therapy Only","carryweapon_ltav","Hybrid",0.681997907642487,0.0366150218276964
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","Hybrid",0.814540285156632,0.0272340337904457
+"Subset of Covariates","Cash Only","arrested_ltav","Hybrid",0.788955889952783,0.0198858918462197
+"Subset of Covariates","Therapy Only","arrested_ltav","Hybrid",0.912572216265817,0.00247422101674661
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","Hybrid",0.86242606162039,0.0157347376331377
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","Hybrid",0.724604790050695,0.106837170572152
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","Hybrid",0.895118356278472,0.043910961922289
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","Hybrid",0.914546193773476,0.0145240256881188
+"Subset of Covariates","Cash Only","domabuse_z_ltav","Hybrid",0.907368784590346,0.0353228157596281
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","Hybrid",0.951416326611525,0.0168123195080748
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","Hybrid",0.862912178648817,0.0653989968944062
+"Subset of Covariates","Cash Only","fam_asb_lt","GenM-1",0,2.58636486178466
+"Subset of Covariates","Therapy Only","fam_asb_lt","GenM-1",0,1.03724594835379
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-1",0.51845657760029,0.0500131138181514
+"Subset of Covariates","Cash Only","drugssellever_ltav","GenM-1",0.526765587354006,0.0245490391245601
+"Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-1",0.526923768957591,0.0113000967720788
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-1",0,0.884611539543152
+"Subset of Covariates","Cash Only","stealnb_ltav","GenM-1",0.506728631718656,0.127111915882029
+"Subset of Covariates","Therapy Only","stealnb_ltav","GenM-1",0.262150711418358,0.753827668484918
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-1",0,12.2112883724373
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-1",0.529010748279009,0.17092718369542
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-1",0.532553676467388,0.13376162320468
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-1",0,7.05708403897411
+"Subset of Covariates","Cash Only","carryweapon_ltav","GenM-1",0.526983180126026,0.00152861564369531
+"Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-1",0.532085861460562,0.00649192199165246
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-1",0,108.446765541967
+"Subset of Covariates","Cash Only","arrested_ltav","GenM-1",0,0.130546407036626
+"Subset of Covariates","Therapy Only","arrested_ltav","GenM-1",0,46.0277614311893
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-1",0,0.820778477627852
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-1",0.574831292435665,0.94714960054352
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-1",0.579703980944894,0.0323415198027584
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-1",0,8.12318324932351
+"Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-1",0,5.07124408727207
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-1",0,0.362005634161138
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-1",0.52044417489585,0.102828563314316
+"Subset of Covariates","Cash Only","fam_asb_lt","GenM-2",0.5188997710372,0.112066704017404
+"Subset of Covariates","Therapy Only","fam_asb_lt","GenM-2",0.520368453077126,6.57206760755896e-05
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-2",0,7.72638895818169
+"Subset of Covariates","Cash Only","drugssellever_ltav","GenM-2",0.522399258243974,0.0317883413127832
+"Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-2",0.523252509974346,0.0143367104685661
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-2",0,1.19534770538824
+"Subset of Covariates","Cash Only","stealnb_ltav","GenM-2",0,5.24485037679688
+"Subset of Covariates","Therapy Only","stealnb_ltav","GenM-2",0,1.67378020849934
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-2",0.506155707257115,0.498037398057636
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-2",0,0.260655553319572
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-2",0.509747845170128,0.121749890773799
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-2",0.516202534182852,0.140774135750031
+"Subset of Covariates","Cash Only","carryweapon_ltav","GenM-2",0,41.7077785941822
+"Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-2",0.522620482219559,1.1510681734959
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-2",0.516689633968636,1.37561704382848
+"Subset of Covariates","Cash Only","arrested_ltav","GenM-2",0.536190902104009,0.0341702127601414
+"Subset of Covariates","Therapy Only","arrested_ltav","GenM-2",0,45.9690024923436
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-2",0,0.584372571566886
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-2",0,0.722183566628684
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-2",0,0.220282890840192
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-2",0,104.93718062012
+"Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-2",0,3.4179253988955
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-2",0.570403455159523,0.878492036432287
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-2",0,2.29018346070991
+"Subset of Covariates","Cash Only","fam_asb_lt","GenM-9",0.514464084758008,0.146310559609712
+"Subset of Covariates","Therapy Only","fam_asb_lt","GenM-9",0.515565217547487,0.0446660187271045
+"Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-9",0,0.252210620458771
+"Subset of Covariates","Cash Only","drugssellever_ltav","GenM-9",0.526226947666896,0.0212517656817169
+"Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-9",0,46.4039359047707
+"Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-9",0,0.0607507849085497
+"Subset of Covariates","Cash Only","stealnb_ltav","GenM-9",0.508067103811275,0.0406252126365391
+"Subset of Covariates","Therapy Only","stealnb_ltav","GenM-9",0.507561370517191,0.195404710494853
+"Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-9",0,3.87246916145913
+"Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-9",0.572026592126643,0.131428261952919
+"Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-9",0.570056898259278,0.277326770523085
+"Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-9",0.541320536399928,0.810552044070831
+"Subset of Covariates","Cash Only","carryweapon_ltav","GenM-9",0.523330204841406,0.0127477036928241
+"Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-9",0.526659840511723,0.0198793930653183
+"Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-9",0.535121728779844,0.00259535307650731
+"Subset of Covariates","Cash Only","arrested_ltav","GenM-9",0,46.5009899268069
+"Subset of Covariates","Therapy Only","arrested_ltav","GenM-9",0.528899019047937,0.00386637024549267
+"Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-9",0,0.0739186931961421
+"Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-9",0.582274025977597,0.186263154626753
+"Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-9",0.579771850848502,0.558172855806144
+"Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-9",0.558259817727426,0.648621919927222
+"Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-9",0.513735209446718,0.01303111179427
+"Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-9",0,35.8498839260365
+"Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-9",0.521111974126229,0.0138706519152899
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","MV Histogram",0.888374309032209,0.0423682194306408
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","MV Histogram",0.88699001561747,0.0395174861271338
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","MV Histogram",0.770101157141244,0.0773847148106743
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","MV Histogram",0.615039794119371,0.0457851710560914
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","MV Histogram",0.885037910160615,0.0138657749711622
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","MV Histogram",0.454814601491574,0.0611631433504188
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","MV Histogram",0.713204193936123,0.418411098302529
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","MV Histogram",0.707192528403199,0.436172220405267
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","MV Histogram",0.961092279777099,0.0369670079378508
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","MV Histogram",0.670955967256153,0.115954433238421
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","MV Histogram",0.946288537318389,0.0185044621800476
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","MV Histogram",0.630772862503751,0.115934739106365
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","MV Histogram",0.661881299460636,0.0435302326178708
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","MV Histogram",0.694788543026914,0.0370036231573825
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","MV Histogram",0.790330770470242,0.0286432966035501
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","MV Histogram",0.933140358861979,0.00667370286067783
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","MV Histogram",0.914178700764433,0.00802599426014111
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","MV Histogram",0.871199092762762,0.0116093594504829
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","MV Histogram",0.929766968815134,0.0285488402533502
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","MV Histogram",0.636687721868499,0.149409109433445
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","MV Histogram",0.819645479533151,0.0752901688473582
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","MV Histogram",0.811197221016998,0.0782362166884894
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","MV Histogram",0.9864564044143,0.00513881530966476
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","MV Histogram",0.932498499788875,0.0267590718569274
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","Hybrid",0.64064093711747,0.130609670486815
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","Hybrid",0.636082687504599,0.124914017205472
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","Hybrid",0.512143659406531,0.199152106064615
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","Hybrid",0.907539761009612,0.000135095172430127
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","Hybrid",0.905686117604393,0.00894540789710236
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","Hybrid",0.853252010137819,0.0194045880328135
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","Hybrid",0.802192755385672,0.279159871066433
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","Hybrid",0.831752161473033,0.244099069264541
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","Hybrid",0.735790309767708,0.448495762184139
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","Hybrid",0.686488915223395,0.108113265159116
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","Hybrid",0.873475410018468,0.0431946526709176
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","Hybrid",0.701572826028452,0.107168350833318
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","Hybrid",0.930635262523389,0.00484723724240957
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","Hybrid",0.778443416042723,0.0267102827837605
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","Hybrid",0.892597185821466,0.00372989686942457
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","Hybrid",0.943822336257362,0.00508677503053709
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","Hybrid",0.886171701670699,0.0106422486546954
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","Hybrid",0.863409129021744,0.00069168723202059
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","Hybrid",0.512978140184313,0.19528327140998
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","Hybrid",0.771324305842359,0.0951055268922833
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","Hybrid",0.315651662203664,0.336264101508247
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","Hybrid",0.90743198370099,0.0258975675581404
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","Hybrid",0.940649325149898,0.0221940380399215
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","Hybrid",0.785117292606399,0.103345396027813
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","GenM-1",0.514671224597562,0.164520907239366
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","GenM-1",0.516032305272751,0.0563724114001678
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-1",0,3.22825390973217
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","GenM-1",0,0.470831243580057
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-1",0.426187343204233,0.054471971923838
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-1",0.108333005284289,0.0547546292752761
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","GenM-1",0,6.39295660161378
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","GenM-1",0.507825765651683,0.116238274784228
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-1",0.512076821708828,0.285224487675318
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-1",0,0.293449733874178
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-1",0.512123606303113,0.0130782699269513
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-1",0,0.396437733546656
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","GenM-1",0.527912615907588,0.0100222919954024
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-1",0.523569477130674,0.129526194140424
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-1",0.517869408510533,0.385818748840779
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","GenM-1",0.525379867246127,0.0253294689026584
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","GenM-1",0.526584057141343,0.0228071967901002
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-1",0.540803567420959,0.0404218372416938
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-1",0,34.4996760564606
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-1",0.581890570764538,0.225987977814913
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-1",0,2.47477145387837
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-1",0.513428509221337,0.0968769020123565
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-1",0,0.334687046870161
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-1",0,35.0432592351337
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","GenM-2",0,20.1805180572991
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","GenM-2",0.515774961520432,0.0718806405687315
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-2",0,0.643183956788425
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","GenM-2",0.528994541611559,0.0125065218661845
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-2",0,0.540041267934138
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-2",0.544668424671088,0.00592984583541332
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","GenM-2",0.507471781555814,0.275133911006978
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","GenM-2",0,1.68795658365025
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-2",0,1.13401912737994
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-2",0.515297067370837,0.0391240645254035
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-2",0,0.215189285394117
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-2",0,1.00212155521369
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","GenM-2",0,46.3779145640868
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-2",0.525949902444508,0.0373177733599429
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-2",0.534811264301997,0.00125306253192052
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","GenM-2",0.518930402354445,0.550369997342511
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","GenM-2",0.517896681526071,0.0902047176769133
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-2",0,23.5352175736141
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-2",0.578264499483642,0.239374759484478
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-2",0.579258966534087,0.210814778598588
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-2",0,32.5567300180913
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-2",0.580587853350286,0.265321432852156
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-2",0,36.0629192222798
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-2",0.551326941596713,0.00682600633357483
+"Reduced Subset of Covariates","Cash Only","fam_asb_lt","GenM-9",0.513310730320671,0.00131804099879822
+"Reduced Subset of Covariates","Therapy Only","fam_asb_lt","GenM-9",0,35.6004055638222
+"Reduced Subset of Covariates","Both Therapy and Cash","fam_asb_lt","GenM-9",0,0.222143576978268
+"Reduced Subset of Covariates","Cash Only","drugssellever_ltav","GenM-9",0.525502259238105,0.0278081117045024
+"Reduced Subset of Covariates","Therapy Only","drugssellever_ltav","GenM-9",0,46.4266227639188
+"Reduced Subset of Covariates","Both Therapy and Cash","drugssellever_ltav","GenM-9",0,0.141896894523403
+"Reduced Subset of Covariates","Cash Only","stealnb_ltav","GenM-9",0.507588741289077,0.427458242432575
+"Reduced Subset of Covariates","Therapy Only","stealnb_ltav","GenM-9",0.507308235529308,0.443770013621262
+"Reduced Subset of Covariates","Both Therapy and Cash","stealnb_ltav","GenM-9",0,0.746129468457769
+"Reduced Subset of Covariates","Cash Only","disputes_all_z_ltav","GenM-9",0,0.205399470969324
+"Reduced Subset of Covariates","Therapy Only","disputes_all_z_ltav","GenM-9",0.514360209055464,0.0809592303364416
+"Reduced Subset of Covariates","Both Therapy and Cash","disputes_all_z_ltav","GenM-9",0,7.38358804796512
+"Reduced Subset of Covariates","Cash Only","carryweapon_ltav","GenM-9",0,0.139315648030088
+"Reduced Subset of Covariates","Therapy Only","carryweapon_ltav","GenM-9",0,0.257436361351958
+"Reduced Subset of Covariates","Both Therapy and Cash","carryweapon_ltav","GenM-9",0.53689972607499,0.0324561930554542
+"Reduced Subset of Covariates","Cash Only","arrested_ltav","GenM-9",0.528971510532314,0.00422481559339005
+"Reduced Subset of Covariates","Therapy Only","arrested_ltav","GenM-9",0.529562213219365,0.00217350461951208
+"Reduced Subset of Covariates","Both Therapy and Cash","arrested_ltav","GenM-9",0.546005268209658,0.0182289565916897
+"Reduced Subset of Covariates","Cash Only","asbhostilstd_ltav","GenM-9",0,35.4824986205119
+"Reduced Subset of Covariates","Therapy Only","asbhostilstd_ltav","GenM-9",0.585033494196436,0.730532465639884
+"Reduced Subset of Covariates","Both Therapy and Cash","asbhostilstd_ltav","GenM-9",0.55805566689912,0.218724864057021
+"Reduced Subset of Covariates","Cash Only","domabuse_z_ltav","GenM-9",0.513162577239458,0.202160942399488
+"Reduced Subset of Covariates","Therapy Only","domabuse_z_ltav","GenM-9",0,36.133428092579
+"Reduced Subset of Covariates","Both Therapy and Cash","domabuse_z_ltav","GenM-9",0.520344088182437,0.0494216336052742

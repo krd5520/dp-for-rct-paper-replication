@@ -109,6 +109,8 @@ mod.coefs=sim_coefs(ncat=ncat,ncat.groups=sapply(cat.probs,length),ncont=ncont,
                     treat.effect=treat.effect,intercept=intercept)
 model.params=list("model.coefs"=mod.coefs,"residual.err.sd"=resid.sd)
 print(mod.coefs)
+sim1.simdata.rseed=1
+sim1.san.rseed=1
 sim1.dta=generate_simulated_dataset(num.cat=length(cat.probs),num.cont=length(cont.funcs),
                                     num.treat=2,
                                     nobs=nobs,mod.coefs=model.params$model.coefs,
@@ -117,8 +119,6 @@ sim1.dta=generate_simulated_dataset(num.cat=length(cat.probs),num.cont=length(co
 
 head(sim1.dta)
 ############ Compare Privacy Budget Parameters #################
-sim1.simdata.rseed=1
-sim1.san.rseed=1
 #overall budgets epsilon, delta
 sim1.synthdata.budget=list("MassiveEps"=c(5000,0),
                       "PureDP_EpsHalf"=c(1/2,0),
@@ -157,7 +157,8 @@ add.formulas=c(
 names(add.formulas)=c("Unbounded","Finite Set")
 
 
-num.cores=1#parallel::detectCores()-1
+#repetitions run in parallel; each sets its own seed, so results do not depend on num.cores
+num.cores=as.integer(Sys.getenv("SIM_CORES","1"))
 ##cl=parallel::makeCluster(num.cores)
 ##doParallel::registerDoParallel(cl)
 
@@ -238,7 +239,7 @@ sim1=main_simulation_budgetcompare(nsims=nsims,nobs=nobs,response=response.vars,
                                        ci.confidence=ci.confidence,stderr.func=stderr.func,
                                        san.rseed=sim1.san.rseed,
                                    #se.normal=se.normal,#n.std.dev=n.std.dev,continuous.limits=cont.limits1,
-                                   continuous.vars=cont.vars.all1,#standardize.vars=std.vars.all1,
+                                   num.cores=num.cores,continuous.vars=cont.vars.all1,#standardize.vars=std.vars.all1,
                                    save.csv.data.dir=save.csv.data.dir)
 
 
@@ -324,7 +325,7 @@ sim2=main_simulation_modelcompare(combos.NCov=combos.NCov,nsims=nsims,
                              range.alpha=range.alpha,n.iters.fulldp=n.iters.fulldp,
                              ci.confidence=ci.confidence,stderr.func=stderr.func,
                              san.rseed=sim2.san.rseed,#,se.normal=se.normal,continuous.limits=cont.limits2,
-                             continuous.vars=cont.vars.all2,save.csv.data.dir=save.csv.data.dir)#standardize.vars=std.vars.all2,diagnostic.file=time.outputs.file)#save.plot.png=save.plot.png)
+                             num.cores=num.cores,continuous.vars=cont.vars.all2,save.csv.data.dir=save.csv.data.dir)#standardize.vars=std.vars.all2,diagnostic.file=time.outputs.file)#save.plot.png=save.plot.png)
 sim2_nonoise=NULL
 # source(paste0(basepath,"/program/functions/generate_simulated_dataset_function.R"))
 # source(paste0(basepath,"/program/functions/simple_simulation_functions.R"))

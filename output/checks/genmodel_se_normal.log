@@ -1,0 +1,4 @@
+Medians over 20 data sets; sd/n = 0.002 , its square root = 0.04472136 
+  se.normal conf.resid.sd san.resid.sd abs.err ci.overlap
+1     FALSE             2      15.8189   1.186      0.561
+2      TRUE             2       0.0508   0.549      0.486

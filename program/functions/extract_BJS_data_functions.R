@@ -6,8 +6,16 @@ extract_styl_final<-function(zip_path,
                              output_subset_data_filename="LiberiaRound5.Rda",
                              quietly=F){
   main.start=proc.time()
+  final_path<-file.path(output_dir,"STYL_Final.dta")
+
+  #if STYL_Final.dta is already present, use it, and keep it
+  if(file.exists(final_path)){
+    return(which_variables(final_path,file.path(output_dir,output_subset_data_filename),quietly=quietly))
+  }
+
+  #otherwise, extract it from the zip file
   if(!file.exists(zip_path)){ #check zip file exists
-    stop('Zip file not found')
+    stop(paste0("Neither ",final_path," nor ",zip_path," found"))
   }
 
   dir.create(output_dir,showWarnings = F,recursive=T) #create output directory
@@ -20,8 +28,6 @@ extract_styl_final<-function(zip_path,
   }
 
   unzip(zip_path, files=styl[1],exdir=output_dir)
-
-  final_path<-file.path(output_dir,"STYL_Final.dta")
 
   extracted_path<-file.path(output_dir,styl[1])
 
@@ -61,8 +67,8 @@ which_variables=function(stata_data_path,subset_data_path, quietly=F){
   ## Blattman, Christopher, Jamison, Julian C., and Sheridan, Margaret.
   ### Replication data for: Reducing Crime and Violence: Experimental Evidence from
   ### Cognitive Behavioral Therapy in Liberia. Nashville, TN: American Economic
-  ### Association [publisher], 2017. Ann Arbor, MI: Inter-university Consortium for
-  ### Political and Social Research [distributor], 2019-10-12. https://doi.org/10.3886/E113056V1
+  ### Association [publisher], 2025. Ann Arbor, MI: Inter-university Consortium for
+  ### Political and Social Research [distributor], 2025-12-21. https://doi.org/10.3886/E113056V2
 
   #'base' variable in AER_1.do
   baseline.full=c('age_b', 'livepartner_b', 'mpartners_b', 'hhunder15_b', 'famseeoften_b',
@@ -92,9 +98,9 @@ which_variables=function(stata_data_path,subset_data_path, quietly=F){
   #Data from:
   ##Blattman, Christopher, Jamison, Julian C., and Sheridan, Margaret. Replication
   ##data for: Reducing Crime and Violence: Experimental Evidence from Cognitive Behavioral
-  ##Therapy in Liberia. Nashville, TN: American Economic Association [publisher], 2017.
+  ##Therapy in Liberia. Nashville, TN: American Economic Association [publisher], 2025.
   ##Ann Arbor, MI: Inter-university Consortium for Political and Social Research [distributor],
-  ##2019-10-12. https://doi.org/10.3886/E113056V1
+  ##2025-12-21. https://doi.org/10.3886/E113056V2
   liberia.full=labelled::remove_attributes(liberia.full,"format.stata")
 
 
