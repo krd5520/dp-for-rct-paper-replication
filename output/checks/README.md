@@ -6,6 +6,7 @@ These results are not used in the paper. All were run on 2026-12-21 with the Doc
 |---|---|---|
 | `genmodel_se_normal.csv`, `.log` | `program/check_genmodel_se_normal.R` | GenModel with `se.normal=FALSE` and `TRUE`, on 20 simulated data sets |
 | `simulations_n1000/` | `program/simulations.R` with `nobs=1000` instead of 100 (line 50), then `program/simulation_table_and_figures.R` | Simulation tables, and settings and runtimes (`time_out_02022026.txt`) |
+| `liberia_rerun/` | `run_all.sh`, unchanged | BJS comparison tables and `liberia_utility.csv` from the complete run. Compare with `output/liberia_utility.csv` and the paper |
 | `../mvhist_feasibility/` | `program/mvhist_feasibility.R` | How often the stability-based histogram finds a proportion above its threshold on the BJS data |
 
 In `../mvhist_feasibility/`:
