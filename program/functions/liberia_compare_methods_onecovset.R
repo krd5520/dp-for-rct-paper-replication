@@ -296,7 +296,7 @@ liberia_compare_methods_onecovset=function(liberia.sub,
                                  rseed=NA)
     response.var=y.vars[idx]
     temp.synth=temp.out[[1]]
-    list(temp.synth[,response.var],temp.out[[2]])
+    list(temp.synth[,response.var,drop=FALSE],temp.out[[2]])
   }
 
   synth.response=parallel::mclapply(seq(1,n.response),get_synth_response_hybriddp)
@@ -441,7 +441,7 @@ liberia_compare_methods_onecovset=function(liberia.sub,
 
       response.var=y.vars[idx]
       temp.synth=temp.out[[1]]
-      list(temp.synth[,response.var],temp.out[[2]])
+      list(temp.synth[,response.var,drop=FALSE],temp.out[[2]])
     }
 
     synth.response=parallel::mclapply(seq(1,n.response),get_synth_response_synthdatadp)

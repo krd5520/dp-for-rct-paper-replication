@@ -225,7 +225,7 @@ variable_info=function(labstr,liberia.sub,sub.covariates,red.sub.covariates,resp
   df.range$label=adjust_label_post(df.range$label)
 
   df.range=manual_adjust(df.range = df.range,liberia.sub=liberia.sub)
-  df.range=df.range[,c("variable","label","type","obs.min","obs.max","subset","reduced.subset","model.role","nVals","nNa")]
+  df.range=df.range[,c("variable","label","type","obs.min","obs.max","subset","reduced.subset","model.role","nVals","nNA")]
   return(df.range)
 }
 
@@ -409,7 +409,7 @@ variable_label_tables=function(basepath=rprojroot::find_rstudio_root_file(),
 
 
   #repeat process with response variables
-  y.clabs=unlist(sapply(liberia.sub[,response.vars.all],
+  y.clabs=unlist(sapply(liberia.sub[,response.all],
                         function(x)attr(x,"label")))
   df.y.vars=data.frame("variable"=names(y.clabs),
                        "label"=y.clabs,

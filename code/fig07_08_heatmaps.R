@@ -30,6 +30,7 @@ RESP_LEVELS   <- c("fam_asb_lt", "stealnb_ltav", "carryweapon_ltav",
 
 lib <- read_input("liberia_utility.csv")
 lib <- lib[lib$method != "Confidential", ]  # in case the input still has it
+lib <- lib[lib$response %in% RESP_LEVELS, ]  # main-text responses only
 lib$method    <- as_method(lib$method)
 lib$covset    <- factor(lib$covset,    levels = intersect(COVSET_LEVELS, lib$covset))
 lib$treatment <- factor(lib$treatment, levels = TREAT_LEVELS)

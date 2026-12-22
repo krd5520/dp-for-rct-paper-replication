@@ -28,8 +28,8 @@ plot.params=list("pt.sz"=4,
 ## Blattman, Christopher, Jamison, Julian C., and Sheridan, Margaret.
 ### Replication data for: Reducing Crime and Violence: Experimental Evidence from
 ### Cognitive Behavioral Therapy in Liberia. Nashville, TN: American Economic
-### Association [publisher], 2017. Ann Arbor, MI: Inter-university Consortium for
-### Political and Social Research [distributor], 2019-10-12. https://doi.org/10.3886/E113056V1
+### Association [publisher], 2025. Ann Arbor, MI: Inter-university Consortium for
+### Political and Social Research [distributor], 2025-12-21. https://doi.org/10.3886/E113056V2
 
 #'base' variable in AER_1.do
 baseline.full=c('age_b', 'livepartner_b', 'mpartners_b', 'hhunder15_b', 'famseeoften_b',
@@ -56,7 +56,10 @@ block.vars=c("tp_strata_alt","cg_strata") #block variables
 
 #focusing on round==5 (term=lt in AER.do file)
 #read in the liberia data
-liberia.full=readRDS(paste(basepath,"data/liberia_replication_data/LiberiaRound5.Rds",sep="/"))
+liberia.sub=readRDS(paste(basepath,"data/liberia_replication_data/LiberiaRound5.Rds",sep="/"))
+#treatments and covariates enter the regressions as numbers, block variables as factors
+liberia.sub[,c(treat.vars,"control",baseline.full)]=
+  lapply(liberia.sub[,c(treat.vars,"control",baseline.full)],function(x)as.numeric(as.character(x)))
 
 reg.formula=paste(response.vars,
                   paste(c(treat.vars,baseline.full,block.vars),collapse="+"),sep="~")
@@ -111,10 +114,10 @@ rep2btab=kableExtra::add_header_above(rep2btab,header=c(" "=2,"Therapy Only"=3,"
 
 writeLines(rep2btab,paste0(outputpath,"/tables/liberia_replicate2b.tex"))
 
-list.diagnostic.liberia.plots= lapply(seq(1,length(response.vars.allltav)),
+list.diagnostic.liberia.plots= lapply(seq(1,length(response.vars)),
                                       function(idx)reg_assumptions(data=liberia.sub,
                                                                    reg.formula[idx],
-                                                                   response.var=response.vars.allltav[idx],
+                                                                   response.var=response.vars[idx],
                                                                    pt.sz=plot.params$pt.sz,
                                                                    ln.sz=plot.params$ln.sz,
                                                                    bs.sz=plot.params$bs.sz))
@@ -144,9 +147,9 @@ saveRDS(liberia.sub,paste(basepath,"data/liberia_replication_data/LiberiaRound5.
 #                    #Data from:
 # ##Blattman, Christopher, Jamison, Julian C., and Sheridan, Margaret. Replication
 # ##data for: Reducing Crime and Violence: Experimental Evidence from Cognitive Behavioral
-# ##Therapy in Liberia. Nashville, TN: American Economic Association [publisher], 2017.
+# ##Therapy in Liberia. Nashville, TN: American Economic Association [publisher], 2025.
 # ##Ann Arbor, MI: Inter-university Consortium for Political and Social Research [distributor],
-# ##2019-10-12. https://doi.org/10.3886/E113056V1
+# ##2025-12-21. https://doi.org/10.3886/E113056V2
 #
 # #Change path below to STYL_Final.dta file from replication download
 # liberia.full=haven::read_stata(paste0(basepath,"/data/liberia_replication_data/STYL_Final.dta")
