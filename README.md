@@ -123,7 +123,18 @@ Approximate time needed to reproduce the analyses on a standard 2026 laptop mach
 - [ ] 3-14 days
 - [ ] > 14 days
 
-[TO COMPLETE: runtimes by program, from the run on computer 2 below.]
+Runtimes on computer 2 below, for `run_all.sh` with `SIM_CORES=8` (total 86 minutes, on 2026-12-21):
+
+| Program | Runtime |
+|---|---|
+| `program/simulations.R` | 21 minutes (simulation 1: 6, simulation 2: 15) |
+| `program/simulation_table_and_figures.R` | under 1 minute |
+| `liberia_preprocess_run.sh` (3 programs) | under 1 minute |
+| `program/liberia_compare_methods_covariate_sets.R` | 64 minutes |
+| `program/liberia_tables.R` | under 1 minute |
+| `code/000pre_format_data.R`, `code/main.R` | under 1 minute |
+
+`liberia_compare_methods_covariate_sets.R` runs one process; `SIM_CORES` does not affect it.
 
 #### Summary of required storage space
 
@@ -139,7 +150,7 @@ Approximate time needed to reproduce the analyses on a standard 2026 laptop mach
 The authors ran the code on two computers:
 
 1. Laptop: 4-core Intel Core i7-1165G7, 16 GB of RAM, Windows 11 Home (version 10.0.26100).
-2. Linux server: 12-core AMD Ryzen 9 5900X, 32 GB of RAM, Ubuntu 26.04, using the Docker image (R 4.5.2). [TO COMPLETE: run started 2026-12-21, not yet finished.]
+2. Linux server: 12-core AMD Ryzen 9 5900X, 32 GB of RAM, Ubuntu 26.04, using the Docker image (R 4.5.2). The complete run with `run_all.sh` on 2026-12-21 ended without errors.
 
 ## Description of programs/code
 
