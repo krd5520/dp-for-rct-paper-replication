@@ -1,0 +1,119 @@
+# Simulations of the paper (Tables 1-4, Figures 3-6), run in the Docker image of this repository.
+# On a pull request: run and check only; the results are kept as a workflow artifact.
+# On main, or when started by hand: also open a pull request with the results, on the branch
+# ci-results/simulations. A new run replaces that branch and updates the same pull request.
+name: Simulations
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "program/**"
+      - "tests/**"
+      - "Dockerfile"
+      - "global-libraries.R"
+      - "user_defined_variables.R"
+      - "run_simulations.sh"
+      - ".github/actions/**"
+      - ".github/workflows/simulations.yml"
+  pull_request:
+    paths:
+      - "program/**"
+      - "tests/**"
+      - "Dockerfile"
+      - "global-libraries.R"
+      - "user_defined_variables.R"
+      - "run_simulations.sh"
+      - ".github/actions/**"
+      - ".github/workflows/simulations.yml"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: simulations-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # The runner has 4 cores. Each repetition sets its own seed, so results do not depend on this.
+  SIM_CORES: "4"
+
+jobs:
+  simulations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false # the simulations do not use the BJS data
+
+      - name: Keep the committed results for comparison
+        run: |
+          mkdir -p "$RUNNER_TEMP/baseline/output"
+          cp output/sim1_privbudget.csv output/sim2_models.csv "$RUNNER_TEMP/baseline/output/"
+
+      - uses: ./.github/actions/build-image
+
+      - name: Run the simulations
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -e SIM_CORES \
+            -v "$PWD":/project -w /project dp-rct-replication:ci bash run_simulations.sh
+
+      - name: Show the end of the R logs
+        if: failure()
+        run: for f in program/*.Rout; do echo "== $f"; tail -n 40 "$f"; done
+
+      - name: Compare with the committed results
+        id: compare
+        continue-on-error: true
+        run: |
+          status=0
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "$PWD":/project -v "$RUNNER_TEMP":/runner -w /project dp-rct-replication:ci \
+            Rscript tests/compare_outputs.R strict /runner/baseline /runner/compare.md \
+              output/sim1_privbudget.csv output/sim2_models.csv || status=$?
+          cat "$RUNNER_TEMP/compare.md" >> "$GITHUB_STEP_SUMMARY"
+          exit $status
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: simulations-results
+          path: |
+            output/
+            program/*.Rout
+          retention-days: 30
+
+      - name: Commit the results
+        if: github.event_name != 'pull_request'
+        run: |
+          # Results only: no .Rda/.Rds files, no checkpoints, no generated data.
+          git add -f -- output ':!output/**/*.Rda' ':!output/**/*.Rds' ':!output/simulations/checkpoints'
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898283+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Simulation results from ${GITHUB_SHA::7}" || echo "No changes to commit"
+          git clean -ffdxq
+          {
+            echo "Results of the simulations, from the [workflow run](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}) on commit ${GITHUB_SHA}."
+            echo
+            cat "$RUNNER_TEMP/compare.md"
+            echo
+            echo "The R logs and all output files, including the .Rda files left out here, are in the run's \`simulations-results\` artifact."
+            echo "A new run of the workflow replaces this branch and updates this pull request."
+          } > "$RUNNER_TEMP/pr-body.md"
+
+      - uses: peter-evans/create-pull-request@v7
+        if: github.event_name != 'pull_request'
+        with:
+          # Needs "Allow GitHub Actions to create and approve pull requests" in the repository
+          # settings, or a token with write access stored as the secret RESULTS_PR_TOKEN.
+          token: ${{ secrets.RESULTS_PR_TOKEN || github.token }}
+          branch: ci-results/simulations
+          title: "Simulation results (workflow run)"
+          body-path: ${{ runner.temp }}/pr-body.md
+
+      - name: Fail if the results differ from the committed results
+        if: steps.compare.outcome == 'failure'
+        run: exit 1

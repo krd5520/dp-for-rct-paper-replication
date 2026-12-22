@@ -1,0 +1,139 @@
+# BJS (2017) data: preparation, replication of BJS Table 2b, comparison of the mechanisms
+# (Tables 5-11 and the BJS figures), run in the Docker image of this repository.
+# Also runs program/mvhist_feasibility.R with 100 repetitions, to check that it works; its
+# output is kept in the artifact only, as 100 repetitions are too few for the results.
+# On a pull request: run and check only; the results are kept as a workflow artifact.
+# On main, or when started by hand: also open a pull request with the results, on the branch
+# ci-results/bjs. A new run replaces that branch and updates the same pull request.
+name: BJS comparison
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "program/**"
+      - "tests/**"
+      - "Dockerfile"
+      - "global-libraries.R"
+      - "user_defined_variables.R"
+      - "liberia_preprocess_run.sh"
+      - ".gitattributes"
+      - "data/liberia_replication_data/STYL_Final.dta"
+      - ".github/actions/**"
+      - ".github/workflows/bjs.yml"
+  pull_request:
+    paths:
+      - "program/**"
+      - "tests/**"
+      - "Dockerfile"
+      - "global-libraries.R"
+      - "user_defined_variables.R"
+      - "liberia_preprocess_run.sh"
+      - ".gitattributes"
+      - "data/liberia_replication_data/STYL_Final.dta"
+      - ".github/actions/**"
+      - ".github/workflows/bjs.yml"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: bjs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bjs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false # STYL_Final.dta is fetched below, from the cache when possible
+
+      - name: Restore the BJS data file from the cache
+        id: lfs-cache
+        uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          # the pointer file changes only when the data file changes
+          key: lfs-${{ hashFiles('data/liberia_replication_data/STYL_Final.dta') }}
+
+      - name: Get the BJS data file
+        run: |
+          git lfs pull
+          ls -l data/liberia_replication_data/STYL_Final.dta
+
+      - name: Keep the committed results for comparison
+        run: |
+          mkdir -p "$RUNNER_TEMP/baseline/output"
+          cp output/liberia_utility.csv "$RUNNER_TEMP/baseline/output/"
+
+      - uses: ./.github/actions/build-image
+
+      - name: Prepare the data, replicate BJS Table 2b, write the variable tables
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "$PWD":/project -w /project dp-rct-replication:ci bash liberia_preprocess_run.sh
+
+      - name: Check the stability-based histogram program (100 repetitions)
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -e FEAS_REPS=100 -e FEAS_CORES=4 \
+            -v "$PWD":/project -w /project/program dp-rct-replication:ci \
+            R CMD BATCH --no-save mvhist_feasibility.R
+
+      - name: Compare the mechanisms on the BJS data, and write the tables
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "$PWD":/project -w /project/program dp-rct-replication:ci \
+            bash -c "R CMD BATCH --no-save liberia_compare_methods_covariate_sets.R && R CMD BATCH --no-save liberia_tables.R"
+
+      - name: Show the end of the R logs
+        if: failure()
+        run: for f in program/*.Rout; do echo "== $f"; tail -n 40 "$f"; done
+
+      - name: Compare with the committed results
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "$PWD":/project -v "$RUNNER_TEMP":/runner -w /project dp-rct-replication:ci \
+            Rscript tests/compare_outputs.R report /runner/baseline /runner/compare.md \
+              output/liberia_utility.csv
+          cat "$RUNNER_TEMP/compare.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bjs-results
+          path: |
+            output/
+            program/*.Rout
+          retention-days: 30
+
+      - name: Commit the results
+        if: github.event_name != 'pull_request'
+        run: |
+          # Results only: no .Rda/.Rds files, no checkpoints, not the 100-repetition check.
+          git add -f -- output ':!output/**/*.Rda' ':!output/**/*.Rds' ':!output/liberia' ':!output/mvhist_feasibility'
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898283+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "BJS comparison results from ${GITHUB_SHA::7}" || echo "No changes to commit"
+          git clean -ffdxq
+          {
+            echo "Results of the BJS comparison, from the [workflow run](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}) on commit ${GITHUB_SHA}."
+            echo
+            cat "$RUNNER_TEMP/compare.md"
+            echo
+            echo "The R logs and all output files, including the .Rda files and the 100-repetition check of \`mvhist_feasibility.R\` left out here, are in the run's \`bjs-results\` artifact."
+            echo "A new run of the workflow replaces this branch and updates this pull request."
+          } > "$RUNNER_TEMP/pr-body.md"
+
+      - uses: peter-evans/create-pull-request@v7
+        if: github.event_name != 'pull_request'
+        with:
+          # Needs "Allow GitHub Actions to create and approve pull requests" in the repository
+          # settings, or a token with write access stored as the secret RESULTS_PR_TOKEN.
+          token: ${{ secrets.RESULTS_PR_TOKEN || github.token }}
+          branch: ci-results/bjs
+          title: "BJS comparison results (workflow run)"
+          body-path: ${{ runner.temp }}/pr-body.md
