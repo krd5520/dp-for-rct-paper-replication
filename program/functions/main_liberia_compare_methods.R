@@ -65,6 +65,10 @@ main_liberia_compare_methods<-function(in.datapath,file.suffix,outputpath,out.da
   }else{
     load(in.datapath)
   }
+  #DPrct indexes single columns as vectors, which fails on the tibble created by haven
+  col.class.attr=attr(liberia.sub,"column.classifications")
+  liberia.sub=as.data.frame(liberia.sub)
+  attr(liberia.sub,"column.classifications")=col.class.attr
 
   if(is.null(continuous.vars)==T){
     col.class=attr(liberia.sub,"column.classifications")
@@ -137,7 +141,7 @@ main_liberia_compare_methods<-function(in.datapath,file.suffix,outputpath,out.da
   full.out=liberia_compare_methods_onecovset(liberia.sub=liberia.sub,
                                    synthdata.budget=synthdata.budget,
                                    mv.bins=mv.bins,use.continuous.noise=use.continuous.noise,
-                                   covariate.vars=sub.covariates,
+                                   covariate.vars=baseline.full,
                                    block.vars=block.vars,treat.vars=treat.vars,response.vars.all=response.vars.all,
                                    cont.as.cont=cont.as.cont,
                                    mv.prop.budget=mv.prop.budget,win.y.resvar=win.y.resvar,win.y.trcoef=win.y.trcoef,
