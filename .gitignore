@@ -18,3 +18,7 @@ output/tables/*
 output/replicate_liberia_analysis/*
 output/*.Rda
 renv/*
+
+# Made-up data, and figures drawn from it
+code/data-mock/
+code/output-mock/

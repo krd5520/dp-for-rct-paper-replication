@@ -5,14 +5,15 @@ reviewer) in the 2026-08-08 decision letter. It needs only `ggplot2` (>= 3.4)
 and `scales`.
 
 ```bash
-Rscript code/main.R                              # mock data -> code/output/
-R3_DATADIR=/path/to/csvs Rscript code/main.R     # real data -> code/output/
+Rscript code/main.R          # real results in output/ -> code/output/
+Rscript code/main.R --mock   # made-up data            -> code/output-mock/
 ```
 
-The simulation and Liberia outputs are **not** in this repository. Without
-`R3_DATADIR`, `main.R` runs `01_make_mock_data.R` and draws the figures from
-made-up numbers, so the design can be reviewed. Do not use those figures in
-the paper. PNGs are written to `code/output/` (override with `R3_OUTDIR`) and
+By default, `main.R` reads the simulation and Liberia results from `output/`
+(override with `R3_DATADIR`), and stops if a file is missing. With `--mock`, it
+runs `01_make_mock_data.R` and draws the figures from made-up numbers, so the
+design can be reviewed. Those figures are labelled "MOCK DATA" and must not be
+used in the paper. The real figures are written to `code/output/` (override with `R3_OUTDIR`) and
 keep the file names used by the paper's `\includegraphics`, so once they are
 generated from real data they can be copied over `figures-main/` and
 `tables-and-figures-appendix/`.
