@@ -1,13 +1,16 @@
 # main.R
 # Regenerate all figures revised in response to Reviewer 3.
-# Run from the repository root:   Rscript code/main.R
-# With real inputs:               R3_DATADIR=/path/to/csvs Rscript code/main.R
+# Run from the repository root:
+#   Rscript code/main.R          real results in output/ -> code/output/
+#   Rscript code/main.R --mock   made-up data, to check the design -> code/output-mock/
+# Set R3_DATADIR to read the real results from another folder.
 
 CODEDIR <- "code"
+MOCK <- "--mock" %in% commandArgs(trailingOnly = TRUE)
 source(file.path(CODEDIR, "00_setup.R"))
 
-if (DATADIR == file.path(CODEDIR, "data-mock")) {
-  message("R3_DATADIR not set: using MOCK data. Do not put these figures in the paper.")
+if (MOCK) {
+  message("Using MOCK data. Do not put these figures in the paper.")
   source(file.path(CODEDIR, "01_make_mock_data.R"))
 }
 

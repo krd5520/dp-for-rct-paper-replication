@@ -10,13 +10,14 @@ suppressPackageStartupMessages({
 })
 
 # ---------------------------------------------------------------------------
-# Paths. DATADIR holds the input CSVs described in README.md; by default the
-# mock data written by 01_make_mock_data.R. Point it at the real simulation /
-# Liberia outputs by setting the environment variable R3_DATADIR.
+# Paths. DATADIR holds the input CSVs described in README.md. Mock data is used
+# only if requested with --mock (see main.R), and has its own output folder.
 # ---------------------------------------------------------------------------
 CODEDIR <- if (exists("CODEDIR")) CODEDIR else "code"
-DATADIR <- Sys.getenv("R3_DATADIR", file.path(CODEDIR, "data-mock"))
-OUTDIR  <- Sys.getenv("R3_OUTDIR",  file.path(CODEDIR, "output"))
+MOCK    <- if (exists("MOCK")) MOCK else FALSE
+DATADIR <- if (MOCK) file.path(CODEDIR, "data-mock") else Sys.getenv("R3_DATADIR", "output")
+OUTDIR  <- if (MOCK) file.path(CODEDIR, "output-mock") else
+  Sys.getenv("R3_OUTDIR", file.path(CODEDIR, "output"))
 dir.create(OUTDIR, showWarnings = FALSE, recursive = TRUE)
 
 read_input <- function(name) {
@@ -27,6 +28,10 @@ read_input <- function(name) {
 
 save_fig <- function(p, name, width, height, dpi = 300) {
   f <- file.path(OUTDIR, paste0(name, ".png"))
+  if (MOCK) {
+    p <- p + labs(title = "MOCK DATA - NOT FOR THE PAPER") +
+      theme(plot.title = element_text(colour = "red", face = "bold"))
+  }
   ggsave(f, p, width = width, height = height, dpi = dpi, bg = "white")
   message("Wrote ", f)
   invisible(f)

@@ -218,7 +218,7 @@ The code is licensed under a Modified BSD License. See `LICENSE.txt`.
 3. `liberia_preprocess_run.sh` prepares the BJS data, replicates BJS Table 2b, and writes the variable tables.
 4. `program/liberia_compare_methods_covariate_sets.R` compares the mechanisms on the BJS data.
 5. `program/liberia_tables.R` writes the tables and figures from step 4.
-6. `code/000pre_format_data.R` and `code/main.R` draw the utility figures (Figures 4-9 and 20). If you run `code/main.R` by itself, set `R3_DATADIR=output`; otherwise it draws the figures from **made-up data**.
+6. `code/000pre_format_data.R` and `code/main.R` draw the utility figures (Figures 4-9 and 20). `code/main.R` reads the results in `output/`. With `--mock`, it instead draws labelled test figures from **made-up data**, in `code/output-mock/`.
 
 Optional, not run by `run_all.sh`: `program/mvhist_feasibility.R` checks how often the stability-based histogram (Algorithm 1, Step 3) finds a cell above its threshold on the BJS data, over a grid of δ and θ. Run it after step 3. `FEAS_REPS` sets the number of repetitions (default 10,000) and `FEAS_CORES` the number of cores (default 1). It writes `output/mvhist_feasibility/`. Installing its version of `DPrct` needs internet access.
 
