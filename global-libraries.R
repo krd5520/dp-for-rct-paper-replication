@@ -1,7 +1,7 @@
 ####################################
 # global libraries used everywhere #
 ####################################
-mran.date <- "2026-02-02"
+mran.date <- "2026-12-23"
 
 get_os <- function(){
   sysinf <- Sys.info()
@@ -48,6 +48,7 @@ global.libraries <- c("remotes",
                       "ggplot2",
                       "scales",
                       "RColorBrewer",
+                      "randomizr",
                       "cowplot",
                       "grafify",
                       "stringr",
@@ -62,7 +63,7 @@ results <- sapply(as.list(global.libraries), pkgTest)
 cbind(global.libraries,results)
 
 # DPrct implements the mechanisms. The paper uses this commit, not the current master.
-dprct.sha <- "f5dc482f0acb7e609c4667f82b505124db627ffd"
+dprct.sha <- "v12232026"#"f5dc482f0acb7e609c4667f82b505124db627ffd"
 installed.sha <- if (requireNamespace("DPrct", quietly = TRUE)) packageDescription("DPrct")$RemoteSha else NULL
 if (!identical(installed.sha, dprct.sha)) {
   remotes::install_github(paste0("krd5520/DPrct@", dprct.sha), upgrade = "never")

@@ -47,7 +47,7 @@ conf.plot=simulation.plot.parameters
 
 ################### SET OVERALL PARAMETERS #####################
 nsims=20 #number of repetitions
-nobs=100 #number of observations
+nobs=1000 #number of observations
 ntreat=2 #number of treatments (including control)
 #treat.effect=5 #treatment effect
 treat.effect=5
@@ -55,7 +55,7 @@ intercept=1 #model intercept
 resid.sd=2 #residual standard deviation
 #resid.sd=0.87
 
-#se.normal=T #use central limit theory to treat the collection of se values from proxies as normal sample.
+se.normal=T #use central limit theory to treat the collection of se values from proxies as normal sample.
 
 #names for treatment and response variables
 response.vars="y"
@@ -120,12 +120,12 @@ sim1.dta=generate_simulated_dataset(num.cat=length(cat.probs),num.cont=length(co
 head(sim1.dta)
 ############ Compare Privacy Budget Parameters #################
 #overall budgets epsilon, delta
-sim1.synthdata.budget=list("MassiveEps"=c(5000,0),
-                      "PureDP_EpsHalf"=c(1/2,0),
-                      "PureDP_Eps1"=c(1,0),
-                      "PureDP_Eps2"=c(2,0),
-                      "PureDP_Eps4"=c(4,0),
-                      "PureDP_Eps6"=c(6,0))
+sim1.synthdata.budget=list("MassiveEps"=c(5000,1/1500),
+                      "PureDP_EpsHalf"=c(1/2,1/1500),
+                      "PureDP_Eps1"=c(1,1/1500),
+                      "PureDP_Eps2"=c(2,1/1500),
+                      "PureDP_Eps4"=c(4,1/1500),
+                      "PureDP_Eps6"=c(6,1/1500))
 sim1.ncat=4
 sim1.ncont=4
 #response.limits1=c(-10,25)
@@ -140,7 +140,7 @@ combos.NCov=data.frame("NCat"=rep(c(2,5,10),each=3),
                        "NCont"=rep(c(2,5,10),3),
                        "Name"=paste("Model",seq(1,9)))
 sim2.eps=1
-sim2.delta=0
+sim2.delta=1/1500
 dpmodel.higher.budget=TRUE
 #response.limits2=c(-10,25)
 
@@ -238,7 +238,8 @@ sim1=main_simulation_budgetcompare(nsims=nsims,nobs=nobs,response=response.vars,
                                        range.alpha=range.alpha,n.iters.fulldp=n.iters.fulldp,
                                        ci.confidence=ci.confidence,stderr.func=stderr.func,
                                        san.rseed=sim1.san.rseed,
-                                   #se.normal=se.normal,#n.std.dev=n.std.dev,continuous.limits=cont.limits1,
+                                   se.normal=se.normal,
+                                   #n.std.dev=n.std.dev,continuous.limits=cont.limits1,
                                    num.cores=num.cores,continuous.vars=cont.vars.all1,#standardize.vars=std.vars.all1,
                                    save.csv.data.dir=save.csv.data.dir)
 

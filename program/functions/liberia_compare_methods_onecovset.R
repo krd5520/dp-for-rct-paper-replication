@@ -133,7 +133,8 @@ liberia_compare_methods_onecovset=function(liberia.sub,
                                      "MakeMVHist.Time"=rep(NA,3),
                                      "SanHistProps.Time"=rep(NA,3),
                                      "SampleHist.Time"=rep(NA,3),
-                                     "Total.Time"=rep(NA,3))
+                                     "Total.Time"=rep(NA,3),
+                                     "MVHist.threshold.change"=rep(F,3))
   comp.times.by.response=data.frame("SyntheticMethod"=c(rep("Hybrid",3),rep("DP-Mb Same Privacy",5)),
                                     "nPredictorVars"=rep(ncol(covariate.data)+length(block.vars)+length(treat.vars),8),
                                     "Timed.Step"=c("total.time","san.response","fit.conf.model",
@@ -155,7 +156,8 @@ liberia_compare_methods_onecovset=function(liberia.sub,
                         "MakeMVHist.Time"=rep(NA,n.otherb),
                         "SanHistProps.Time"=rep(NA,n.otherb),
                         "SampleHist.Time"=rep(NA,n.otherb),
-                        "Total.Time"=rep(NA,n.otherb))
+                        "Total.Time"=rep(NA,n.otherb),
+                 "MVHist.threshold.change"=rep(F,n.otherb))
     comp.times.by.response.other=
             data.frame("SyntheticMethod"=rep(unlist(otherbudgetsDP.names),each=5),
                        "nPredictorVars"=rep(ncol(covariate.data)+length(block.vars)+length(treat.vars),5*n.otherb),
@@ -206,12 +208,17 @@ liberia_compare_methods_onecovset=function(liberia.sub,
                                          rseed=NA)
 
 
+
   for(tvar in c("control",treat.vars)){
     mv.out[,tvar]=ifelse(mv.out$treatment==tvar,1,0)
   }
 
   mv.synth.comp.time=attr(mv.out,"comp.time") #computation time
+
   comp.times.perturb.hist[1,5:8]=mv.synth.comp.time
+  if(is.null(attr(mv.out,"MVhist.warning"))==F){
+    comp.times.perturb.hist[1,9]=grepl("set to 0")
+  }
   comp.times.summary=c(comp.times.summary,
                        list("Perturb MV Histogram"=(proc.time()-get.synths.start)[[3]]))
 

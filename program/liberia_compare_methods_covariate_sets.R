@@ -20,7 +20,7 @@ use.obs1=TRUE #use the data set that sets odd observation to value 1
 
 ###### Privacy global paramaters ####3
 bins.param=2/3 #bins for multivariate histograms
-synthdata.budget=c(1,0) #overall budget epsilon, delta
+synthdata.budget=c(1,1/1500) #overall budget epsilon, delta
 use.continuous.noise=TRUE #whether uniform noise should be added to midpoint of continuous variables
 use.genmod.full=T
 use.mvhist.full=T
@@ -50,8 +50,8 @@ reg.plot.props=list("pt.sz"=0.3,"ln.sz"=0.7,"bs.sz"=9,"ncol"=2,"width"=8,"height
 
 #### Other Budgets for Full DP
 ### otherbudgetsDP list with each element representing a budget. Each element should have mv.epsilon,mv.delta,per.y.eps,per.y.del
-otherbudgetsDP=list("DP-Mb Fix MV Budget Double Overall"=c(synthdata.budget,1/8,0),
-                    "DP-Mb Fix MV Budget to Each Y Budget"=c(synthdata.budget,1,0))
+otherbudgetsDP=list("DP-Mb Fix MV Budget Double Overall"=c(synthdata.budget,1/8,1/1500),
+                    "DP-Mb Fix MV Budget to Each Y Budget"=c(synthdata.budget,1,1/1500))
 
 ########
 each.rseed=1

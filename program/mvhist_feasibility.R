@@ -12,7 +12,7 @@
 basepath = rprojroot::find_rstudio_root_file()
 
 ################## PARAMETERS ##############################
-dprct.fixed.sha="ae20950c8d2d7b17f8b374bcc11db6a551f9d3f1"
+dprct.fixed.sha="v12232026"#"ae20950c8d2d7b17f8b374bcc11db6a551f9d3f1"
 n.reps=as.integer(Sys.getenv("FEAS_REPS","10000"))
 n.check=min(100,n.reps) #repetitions per cell also run through DPrct::dp_perturbed_hist()
 num.cores=as.integer(Sys.getenv("FEAS_CORES","1"))

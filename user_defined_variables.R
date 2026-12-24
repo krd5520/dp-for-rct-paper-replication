@@ -15,7 +15,7 @@ BJS_data_path=paste0(code_path,"/data/LiberiaRound5.Rda")
 ############# Simulation Variables ###########
 ##############################################
 
-simulations.file.suffix="02022026"
+simulations.file.suffix="12232026_senorm"
 simulations.generated.data.directory=paste0(code_path,"/data/simulated_data")
 simulations.output.directory=paste0(code_path,"/output")
 
@@ -37,5 +37,5 @@ simulation.plot.parameters=list("pt.sz1"=0.3,"ln.sz1"=0.7,"bs.sz1"=8,
 #####################################################
 
 #suffix shared by liberia_compare_methods_covariate_sets.R (writes) and liberia_tables.R (reads)
-liberia.file.suffix="v02132026"
+liberia.file.suffix="v12232026_senorm"
 
